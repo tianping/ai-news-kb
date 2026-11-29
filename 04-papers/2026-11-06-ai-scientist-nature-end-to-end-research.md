@@ -6,7 +6,12 @@
 - **原文**：https://mp.weixin.qq.com/s/7XvzQI-RSJ0pb1jQVvX8aw
 - **论文**：Towards end-to-end automation of AI research，*Nature* 651 (8107)，**2026-03-25 发表**
   - https://www.nature.com/articles/s41586-026-10265-5
-- **代码**：https://github.com/SakanaAI/AI-Scientist（模板版 + Automated Reviewer）；无模板版另有仓库（见论文）
+- **代码**（2026-11-29 核对）：
+  - v1 模板版 + Automated Reviewer：https://github.com/SakanaAI/AI-Scientist（约 1.5 万 star）
+  - v2 无模板版（Agentic 树搜索）：https://github.com/SakanaAI/AI-Scientist-v2（约 7.6 千 star）
+  - 两个仓库 2025-12 之后没再推送；GitHub 显示许可证为 NOASSERTION（自定义许可，商用前看仓库里的 LICENSE 原文）
+- **预印本**：arXiv 2606.15497
+- **追加来源**：微信公众号「学知大模型」2026-10-11（2026-11-29 收到），https://mp.weixin.qq.com/s/_a5rpc1taRa7viqC_Jmk_g ——内容与本篇几乎相同（同一套盲审成绩、四阶段流水线、69%/0.62 对 0.49、Scaling Law、撤稿与水印、Nihar Shah 诚信问题），新信息只有上面的 v2 仓库链接；文首有「后台回复关键词领 150+ Skill 表格」引流
 - **团队**：Sakana AI、牛津大学、UBC、Vector Institute（Chris Lu、Cong Lu、Robert T. Lange、Jakob Foerster、David Ha、Jeff Clune 等）
 
 > ⚠️ 论文是 2026 年 3 月发表的，不是新消息；这篇公众号是回顾式解读（文末还有引流广告）。
