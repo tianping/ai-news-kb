@@ -333,6 +333,7 @@
 - 个人观察与思考
 
 ### 六、AI学术应用
+- [Nature Review Studio：蒸馏 1287 份 Nature 审稿意见的预审 + 返修 Skill（学术AI大模型）](06-academic/2026-11-29-nature-review-studio-skill.md) — mumdark/nature-review-studio（v1.4.1，约 199★，无 LICENSE，2026-08 后未更新）：Codex skill（可导入 WorkBuddy），12 个审稿问题轴（实验设计/图表/结论过满居前）+ 6 种审稿人组合 + 21 种回复策略 + 8 种任务状态；review 预审定位到章节图表，respond 保留原编号把一条意见拆成 1a/1b/1c 并写动作、位置、完成依据，修订稿回传再逐项核对（例：公开代码可勾、原始 MRI 待确认）；固定输出 docx+md；附三段提示词；注意未发表稿件会上传给模型服务商，审稿人身份收到的稿件别丢进去 (2026-11-29)
 - [研究生该用的 Agent Skill 清单：科研、论文、工具 13 个（AI学术圆桌派，转小红书）](06-academic/2026-11-28-grad-student-skills-list.md) — 图片消息 OCR 整理，原帖小红书「可可在读博」标推广、配扫码引流；科研：Auto-Empirical-Research-Skills（实证全流程）、LAMDA-NeSy/Research-Starter-Kit（南大郭兰哲科研入门手册）、academic-research-skills（研究→撰写→评审→修订，58.9k★）、K-Dense scientific-agent-skills（177 项、含单细胞/CRISPR 筛选/变异注释，MIT，58.8k★）、HKUSTDial/Supervisor-Skills（赛博博导）；论文：academic-humanizer 去 AI 味（「Nature 推荐」未核到）、econ-writing-skill（审稿报告+Beamer）、cn-economics-thesis-workflow-skill；工具：ppt-master（80.9k★）、academic-ppt-master、Windows C 盘清理 skill（仓库未确认）；12/13 已对上 GitHub 并换掉 t.cn 短链
 - [JFS 整理的 159 个免费金融与会计研究数据源：八大板块与取数清单（经管智能体）](06-academic/2026-11-26-jfs-159-free-finance-datasets.md) — Joint Finance Seminar 组织者（含伊尔梅瑙工大助理教授 Gerrit Köchling）维护的 Free data sources for finance and accounting research，159 条逐个验过链接、最近一次检查 2026-11（原址已核对可访问）；先分清四种「免费」：直接下载 / 免费注册 / 仅限非商业学术用途 / 需申请或只能在线查询；八大板块——资产定价（French 库、AQR、Shiller 1871 起、Damodaran 1928 起、Welch–Goyal、JKP 153 特征 93 国、HXZ q 因子、Baker–Wurgler 情绪、Cboe VIX 族）、公司与会计（清洗过的 10-K 全文、CEO 强制变更、CFO 离职、薪酬 delta/vega、Loughran–McDonald 词典）、银行信贷与家庭（纽约联储资产负债表与家庭债务面板、FDIC、CFPB 投诉、Fannie/Freddie 贷款级）、创新与年轻企业（KPS 专利价值、Ewens 组织资本、Census）、监管政治与政策不确定性（EPU 1900 起、地缘政治风险、政治关联）、ESG 气候（Sautner 电话会气候暴露 34 国逾万家公司、生物多样性风险、碳价不确定性）、文化注意力与新闻（WSJ 主题注意力、Google Trends、社交媒体注意力）、宏观与国际（FRED/FRED-MD、BIS、JST 18 国 1870 起、World Bank、IMF）；用法：按研究问题反查而非按类别翻，拿到后核对覆盖区间与更新频率、确认条款、记原始出处；附可直接用的取数筛选提示词 (2026-11-26)
 - [WorkBuddy + Zotero + Obsidian：自动下载、批量精读论文，搭个人科研知识库（AI前沿速递）](06-academic/2026-11-11-workbuddy-zotero-obsidian-research-kb.md) — Zotero 存文献、Obsidian 存笔记、WorkBuddy 执行：Zotero MCP 插件接入→Literature Ingest Skill 检索下载入库（存下可读 PDF 才算成功）→按 paper-template 批量精读写入 notes→以仓库为工作区跨论文问答，结论标来源、证据不足明说；仅测 5 篇开放获取论文，配套资料需私信领取 (2026-11-11)
@@ -379,6 +380,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 06-academic | Nature Review Studio：蒸馏 1287 份 Nature 审稿意见的预审 + 返修 Skill（学术AI大模型） | 2026-11-29 |
 | 05-events | Claude 被指「暗中破坏 AI 研究」：Anthropic 辩称过度谨慎，马斯克推测条款进了训练集（新智元） | 2026-11-29 |
 | 06-academic | 研究生该用的 Agent Skill 清单：科研、论文、工具 13 个（AI学术圆桌派，转小红书） | 2026-11-28 |
 | 02-tools | WorkBuddy 上线电脑操控（Computer Use）：自动总结微信群、体检电脑、WPS 洗数据、合并 PDF（苍何） | 2026-11-27 |
