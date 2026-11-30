@@ -27,5 +27,34 @@ Nature 同一天刊发三篇 Agent 文章：三套智能体分别负责闭环科
 
 ## 备注
 
-- 公众号观点文，"Nature 同一天三篇 Agent 文章"未给具体论文标题与 DOI，需自行检索核实（原文未列出）
+- 公众号观点文，原文未给论文标题与 DOI；2026-11-29 已据第二个来源补齐并核实，见下节
 - 涉及生物信息学 + AI Agent，归 ai-news-kb（`02-tools` 智能体工具方向）
+
+## 三篇论文详情（2026-11-29 补充）
+
+> 追加来源：公众号「小柒生信」2026-10-12（2026-11-29 收到），https://mp.weixin.qq.com/s/ZUSkuYT3G1EAsmk1Oaxwyg ——逐篇讲了核心图表，文中夹带付费科研服务广告。
+> 核实：三篇都在 **2026-05-19** 在线发表于 *Nature*（Co-Scientist 印刷版在 Vol 655，2026-07-09）。公众号 9–10 月才写，不是新消息。
+
+| # | 论文 | 团队 | 链接 |
+|---|---|---|---|
+| 1 | A multi-agent system for automating scientific discovery（**Robin**） | FutureHouse | https://www.nature.com/articles/s41586-026-10652-y |
+| 2 | Accelerating scientific discovery with **Co-Scientist** | Google（基于 Gemini 2.0） | https://www.nature.com/articles/s41586-026-10644-y |
+| 3 | An AI system to help scientists write expert-level empirical software（**ERA**） | Google | https://www.nature.com/articles/s41586-026-10658-6 |
+
+对应上面的三类：Robin = 闭环假设推演，Co-Scientist = 多智能体思辨评估，ERA = 自主写分析代码。
+
+### 1. Robin：文献 → 假设 → 实验数据分析闭环
+- 三个子 Agent：**Crow** 文献检索、**Falcon** 深度分析、**Finch** 处理实验数据；实验结果反过来修正假设。
+- 案例：干性年龄相关性黄斑变性（dAMD）。检索 151 篇文献 → 筛出 10 种疾病机制 → 定方向为增强视网膜色素上皮（RPE）细胞吞噬能力 → 流式细胞术筛候选药物，Finch 自动分析数据。
+- 湿实验由人做，AI 负责出假设和分析数据。
+- 消融实验：把 Crow/Falcon 换成直接调 o4-mini，再由盲评科学家比较提案质量（PMC 全文）。
+
+### 2. Co-Scientist：多智能体"科学辩论"
+- 六类 Agent 分工：生成假设、反思、排序（锦标赛 Elo）、迭代优化等，加上科学家用自然语言反馈的人在回路机制。
+- 湿实验验证了三个方向：急性髓系白血病（AML）药物重定位、肝纤维化靶点、细菌耐药机制。
+- 推理扩展：203 个科研目标，把生成过程分 10 个阶段，平均 Elo 和最高 Elo 都随推理算力上升。原文提醒，**Elo 升高不等于实验成功率同步升高**。
+
+### 3. ERA：LLM + 树搜索写"专家级"科研软件
+- 大模型写代码，树搜索（加进化搜索）按评分持续改进。
+- 16 个 Kaggle 任务上优于单次生成、千次采样和 AIDE；加入专家经验和文献思路后更好。
+- **单细胞相关**：在 OpenProblems 的 scRNA-seq 批次整合基准上，多种方法经 ERA 改进后综合分明显提高，BBKNN 改进版最突出。原文强调这不只是调参，是改了算法本身：既减少批次差异，又保留生物学信号。
