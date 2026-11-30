@@ -6,6 +6,8 @@
 - **分类**：02-tools（3D / Blender / MCP）
 - **仓库**：https://github.com/ahujasid/mcp-for-blender （官网 https://www.mcp-for-blender.com/ ）
 - **状态（2026-11-27 用 GitHub API 和 PyPI 核对）**：原名 `ahujasid/blender-mcp`，现已改名 `mcp-for-blender`；MIT，约 3.6 万 star，最近 push 2026-11-26；PyPI 包 `mcp-for-blender` 2.3.3 指向该仓库，是官方包（旧包名 `blender-mcp` 停在 2.0.0）
+- **⚠️ 许可证已变（2026-11-30 核对）**：2026-11-29 的提交（feat: generate images and videos from Blender blockouts）把 LICENSE 从 MIT 换成了 **GPL-3.0**；当前约 3.65 万 star、3.4K fork。11-29 之前拉的代码仍按 MIT，之后的版本按 GPL-3.0（自用无碍，改了再分发要开源）
+- **追加来源**：公众号「晓白AI纪元」2026-11-27，https://mp.weixin.qq.com/s/tcvVe22XUCsZhEKcoUFeyQ （工具本身的完整介绍，见文末「补充」一节；该文写 MIT，已过时）
 - **相关**：[Blender 四个 AI 插件](2026-10-23-blender-ai-plugins-loopcut-video-to-blender-skills.md)、[程序员视角的 Blender 与 Agent 自动化](2026-10-23-blender-for-programmers-agent-automation.md)、[StableGen](2026-11-27-stablegen-blender-ai-mesh-texture-rig.md)、[Blueprint](2026-11-26-blueprint-claude-code-sketch-to-blender-house.md)、[blender-skills](2026-11-18-blender-skills-94-technical-art-team.md)
 
 > 实操教程，作者用这套流程在 Blender 5.3 里做出一座「星云双旋未来大厦」滨海建筑，全程对话，没有手动拖顶点和连材质节点。
@@ -65,3 +67,45 @@
 - 五个坑都很具体，第 3 条（单客户端占端口）和第 4 条（中文界面节点名本地化）对用 Claude Desktop / Claude Code 接同一个 MCP 也适用
 - 一键安装是 `curl | sh`，域名已核对是项目官网；习惯上还是先手动配 `mcp.json` 更可控
 - 原文只用了 Gemini Neon，换 Claude 等能看图的模型走同一个 MCP 应该同样可行，但作者没有对比
+
+## 补充：工具本身的细节（晓白AI纪元，2026-11-30 合并）
+
+**名字**：仓库原名 blender-mcp → PyPI 包 `mcp-for-blender` → Blender 插件列表显示「Interface: MCP for Blender」，三者是同一个东西；老配置 `uvx blender-mcp` 还能跑。作者 Siddharth Ahuja，2025-03 建仓，第三方社区项目，与 Blender 基金会无关。
+
+**架构**：Blender 插件 `addon.py` 开本地 TCP 服务（默认 9876），MCP 服务端 `src/blender_mcp/server.py` 把客户端调用翻成 JSON（`type`+`params`，回包 `status`+`result`）。环境：Blender 3.0+、Python 3.10+、uv。
+- **安全**：这个 socket **没有认证也没有加密**，能连上端口的人就能在 Blender 里跑任意 Python。只听 localhost，跨机器用 SSH 隧道，别开公网。
+
+**九类工具（README Capabilities）**
+| 工具 | 作用 |
+|---|---|
+| `execute_blender_code` | 在当前场景跑 bpy：建物体、材质、灯光 |
+| `look` | 回传视口/相机/多角度/线框/X 光/动画帧截图，供 AI 自查 |
+| 读场景 | 一行一个对象列出场景 |
+| 生成模型 | 接 Meshy、Tripo、Hyper3D Rodin、腾讯混元3D（要密钥/额度） |
+| 找素材 | Poly Haven（约 2400 件，全 CC0）、Poly Pizza（约 1.06 万低模，约 69% 是 CC-BY 要署名，导入时署名写进 .blend 自定义属性）、Sketchfab |
+| 造世界 | World Labs Marble 生成可探索高斯泼溅场景（要 Blender 5.3+） |
+| `get_addon_status` / `disable_telemetry` / `record_trajectory_feedback` | 查状态、遥测开关、轨迹反馈 |
+
+**安装五步（另一套写法，可和上面的对照）**
+```bash
+brew install uv          # 用官方安装器，别 pip install uv（可能没有 uvx）
+uvx mcp-for-blender setup   # 自动找 Claude Desktop/Claude Code/Codex/Cursor/VS Code 写配置，改动的文件留 .bak
+# 只接 Codex：
+codex mcp add blender -- uvx mcp-for-blender && codex mcp list
+uvx mcp-for-blender install-addon   # 复制插件，再到 Preferences → Add-ons 确认勾选
+# Blender 3D 视图按 N → MCP for Blender → Start MCP Server
+# 可选：Codex 侧边实时视口（点物体附到下一句、素材出缩略图）
+codex plugin marketplace add ./integrations/codex
+```
+第一句先试「放一个立方体，换成蓝色，保存工程」，视口变化且截图能回来就通了。
+
+**比上文多出的几个坑**
+- **大需求超时**：一次只交代一件事，按结构 → 道具 → 材质 → 灯光拆轮次。
+- **拉 Poly Haven 素材卡住**：下载走主线程，UI 会冻结；分辨率每升一档文件约大 4 倍，非特写用 1k/2k。
+- **两个客户端串台**：要多开就各指定端口，比如 `--port 9877`，插件面板改成同一端口。
+- **怕 AI 乱跑代码**：先存盘（有些操作撤销不了）；`export BLENDER_MCP_SAFE_MODE=1` 后脚本执行前会检查，读写文件、起进程、联网会被打回。
+- **遥测**：默认收匿名工具用量，提示词/代码/截图要主动勾选才上传；客户端配置加 `DISABLE_TELEMETRY=true` 全关。
+
+**官方演示**：一句话做低模地牢+守金币的龙；Poly Haven HDRI+岩石植被搭海滩；参考图复刻低模木屋；读场景生成 Three.js 草图。另引了 [Codex + Blender + Three.js 3D 世界](2026-11-18-codex-blender-threejs-explorable-3d-world.md) 那篇的数字（18 件道具、54 张检查图、46.3 万→22.5 万面），并强调网页、物理、角色动画是 Codex 另写的，mcp-for-blender 只管 Blender 里的建、改、看、导出；MCP 断了可以退回让 Codex 写脚本跑后台 Blender。
+
+**适合 / 不适合**：草模预演、批量改材质灯光、零基础用现成素材起步 → 值得；可交付的精细角色、复杂曲面、一键生成完整游戏 → 别指望；公司电脑先过 IT（可用 pipx/Docker 代替 uv）。
