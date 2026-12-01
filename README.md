@@ -33,6 +33,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [srt-whiteboard-animation：字幕文件丢给 Agent，自动做白板手绘动画（不会笑青年）](02-tools/2026-12-01-srt-whiteboard-animation-skill.md) — geeklee/srt-whiteboard-animation（MIT，约 6K star，已核对；同名 fork 很多认准 geeklee）：SRT 按 25–35 秒拆幕→分镜配图策略→统一线稿（米黄纸 #F5EBD7、深灰线、少量红橙蓝）→annotation.json 按字幕事件排出场顺序（铺垫→主体→动作→结果，protectedRegions 防遮挡穿帮）→浏览器预览台调整→手握笔先 ink 后 color 逐幕渲染→合并；每步停下等确认；skill 内 .venv 装 opencv/numpy/av，线稿靠 Agent 自身生图；作者用 WorkBuddy 实测两幕 30 秒工业革命简史；无配音需另做 TTS，适合短科普 (2026-12-01)
 - [Affinity 3.3：Canva 免费的三合一设计软件，对标 Adobe（一刻设计 + 官方资料核对）](02-tools/2026-12-01-affinity-3-3-free-design-suite.md) — Photo/Designer/Publisher 合并为官方永久免费应用（Win/Mac，需 Canva 账号，仅云端 AI 收费），可导入 PSD/INDD；3.3（2026-09-15，60+ 项）：Mask/Deform（骨骼链改姿势）、Blend Tool、G2 曲线能量、RAW 全局预设与天文堆栈、Scripting Studio、OCIO 2.5；⚠️ 原文分发第三方「免登录解锁版」，未收录，请走官网下载 (2026-12-01)
 - [WorkBuddy 上线电脑操控（Computer Use）：自动总结微信群、体检电脑、WPS 洗数据、合并 PDF（苍何）](02-tools/2026-11-27-workbuddy-computer-use-wechat-summary.md) — 设置→智能体→「电脑应用操控」安装，开辅助功能+屏幕录制权限（众测中）；操作微信把指定群消息转发到微信流、调公众号文章提取 Skill 沉淀到本地，再设每天早上定时整理；也能代发消息但慢、作者不建议全自动；Mac 体检报告+缓存待确认清单移废纸篓+检查登录项；WPS 洗表另存新表；合并杂乱 PDF 并横转竖；作者称 Codex Computer Use 操作微信会闪退、WorkBuddy 较稳；写操作先确认，原文无量化实测
 - [用 Gemini Neon + Blender MCP 做 3D 资产：配置、分步建模与五个坑（老金独立开发）](02-tools/2026-11-27-gemini-neon-blender-mcp-3d-assets.md) — ⚠️ 11-29 起许可证由 MIT 改为 GPL-3.0；补充晓白AI纪元：九类工具、socket 无认证只听 localhost、SAFE_MODE、遥测开关、多实例换端口、Codex 实时视口插件；ahujasid/mcp-for-blender（原 blender-mcp，原 MIT 现 GPL-3.0，约 3.6 万 star，PyPI 包 mcp-for-blender 已核对为官方）：Cursor/Antigravity 里的 Gemini Neon 写 bpy 脚本、经 localhost:9876 驱动本地 Blender，look 回传渲染图自查穿模比例；装法 uv 官方渠道 + mcp.json 写 uvx 绝对路径 + install-addon，两边彻底重启；第一句给齐造型/材质/光线/用途，按 Collection 分步建每步看四视图；附道具/建筑/局部调整三个 Prompt；五个坑：GUI 不继承 PATH、Cycles+Metal 并发 look 卡死先用 EEVEE、同时只能连一个客户端、中文界面按 node.type 找 BSDF、Solid 视图看不到材质；可接 Poly Haven/Sketchfab/Tripo/Meshy
@@ -383,6 +384,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | srt-whiteboard-animation：字幕文件丢给 Agent，自动做白板手绘动画（不会笑青年） | 2026-12-01 |
 | 06-academic | SCI 论文在数据声明里写「请 AI 直接录用」，见刊 20 天才撤稿（生物学霸） | 2026-12-01 |
 | 02-tools | Affinity 3.3：Canva 免费的三合一设计软件，对标 Adobe（一刻设计 + 官方资料核对） | 2026-12-01 |
 | 05-events | AI 疑似攻破 RSA-2048？传闻、Aaronson 的原话与 21 位密码学家成立 CIRG（机器之心） | 2026-11-30 |
