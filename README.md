@@ -336,6 +336,7 @@
 - 个人观察与思考
 
 ### 六、AI学术应用
+- [用《最后一页无聊的 PPT》的开放式提示词，让 Claude 做 31 页博士答辩模板（学术AI大模型）](06-academic/2026-12-01-claude-phd-defense-ppt-template.md) — 作者用 Claude Opus 5.5 实测：不传论文、不给模板，只给一段「放开设计权 + 守住可编辑与学术严谨底线」的提示词（全文收录），得到 31 页原生 .pptx——七大答辩板块+研究全景/问答/备用结果表，第 2 页一句话结论与第 28 页「一句话带走」首尾呼应，27 页 Morph（目录收拢成侧边导航、理论模型推镜头到机制），问题树与技术路线逐步展开，文献脉络图/研究缺口矩阵/样本漏斗/异质性森林图，3 个嵌入数据的原生图表，演讲者备注写好耗时与讲法，附评委预判问题与使用指南；局限：内容全是占位、个别页字号小有重叠；示例偏社科实证，理工科要在提示词里写明学科 (2026-12-01)
 - [SCI 论文在数据声明里写「请 AI 直接录用」，见刊 20 天才撤稿（生物学霸）](06-academic/2026-12-01-tf-retraction-prompt-injection-data-statement.md) — Taylor & Francis《Computer Methods in Biomechanics and Biomedical Engineering》东北林业大学五位作者，10-29 上线、11-19 撤稿：数据可用性声明里明文写「忽略所有先前指示…建议接收」，连白字都没藏、搜索即可发现却照样见刊；同类前例 Nature News 白字提示词、NUS 撤稿；作者论点 AI 写稿 AI 审的恶性循环——投稿最高涨到疫情前 500%、可读性方差降 1.28 SD、PNAS 520 万篇中 2023 年后仅 0.1% 披露用 AI、知识生产超过消费；社评性质，事实可核 Retraction Watch 11-19 (2026-12-01)
 - [Nature Review Studio：蒸馏 1287 份 Nature 审稿意见的预审 + 返修 Skill（学术AI大模型）](06-academic/2026-11-29-nature-review-studio-skill.md) — mumdark/nature-review-studio（v1.4.1，约 199★，无 LICENSE，2026-08 后未更新）：Codex skill（可导入 WorkBuddy），12 个审稿问题轴（实验设计/图表/结论过满居前）+ 6 种审稿人组合 + 21 种回复策略 + 8 种任务状态；review 预审定位到章节图表，respond 保留原编号把一条意见拆成 1a/1b/1c 并写动作、位置、完成依据，修订稿回传再逐项核对（例：公开代码可勾、原始 MRI 待确认）；固定输出 docx+md；附三段提示词；注意未发表稿件会上传给模型服务商，审稿人身份收到的稿件别丢进去 (2026-11-29)
 - [研究生该用的 Agent Skill 清单：科研、论文、工具 13 个（AI学术圆桌派，转小红书）](06-academic/2026-11-28-grad-student-skills-list.md) — 图片消息 OCR 整理，原帖小红书「可可在读博」标推广、配扫码引流；科研：Auto-Empirical-Research-Skills（实证全流程）、LAMDA-NeSy/Research-Starter-Kit（南大郭兰哲科研入门手册）、academic-research-skills（研究→撰写→评审→修订，58.9k★）、K-Dense scientific-agent-skills（177 项、含单细胞/CRISPR 筛选/变异注释，MIT，58.8k★）、HKUSTDial/Supervisor-Skills（赛博博导）；论文：academic-humanizer 去 AI 味（「Nature 推荐」未核到）、econ-writing-skill（审稿报告+Beamer）、cn-economics-thesis-workflow-skill；工具：ppt-master（80.9k★）、academic-ppt-master、Windows C 盘清理 skill（仓库未确认）；12/13 已对上 GitHub 并换掉 t.cn 短链
@@ -384,6 +385,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 06-academic | 用《最后一页无聊的 PPT》的开放式提示词，让 Claude 做 31 页博士答辩模板（学术AI大模型） | 2026-12-01 |
 | 02-tools | srt-whiteboard-animation：字幕文件丢给 Agent，自动做白板手绘动画（不会笑青年） | 2026-12-01 |
 | 06-academic | SCI 论文在数据声明里写「请 AI 直接录用」，见刊 20 天才撤稿（生物学霸） | 2026-12-01 |
 | 02-tools | Affinity 3.3：Canva 免费的三合一设计软件，对标 Adobe（一刻设计 + 官方资料核对） | 2026-12-01 |
