@@ -69,4 +69,17 @@ npx ffmpeg-skill review    # 生成本地审片页
 - 这个项目最值得学的其实和视频无关：**「先测量、只给命名参数、合同从代码派生、执行后复检」这四条，是任何让 Agent 操作真实文件的工具都该有的结构**。和库里 iPhone Use 那篇的失败恢复设计、Code2Video 的"渲染后读回自检"是同一类工程直觉
 - 和 Concat 的区别：Concat 是带界面的剪辑器顺手内置了 MCP；这个是纯工具箱，没界面但把可验证性做到底
 - 原文结尾有作者自家付费软件安装服务的推广，内容本身是客观的项目介绍
-- star 数未核；"42 个工具、12 个稳定"等数字来自原文与 README
+- star 数 12-02 已核：约 1.36 万（见下方更新）；"42 个工具、12 个稳定"等数字来自原文与 README
+
+## 更新（2026-12-02：中文翻译版 + 复核）
+
+- **第二篇来源**：微信公众号「AI老炮真话」（杨舜），2026-12-02，《ffmpeg-skill：让编码 Agent 自己动手剪视频的 42 个工具，现在有中文版了》，https://mp.weixin.qq.com/s/CSTbptp9MI6vR-M2nh-thw 。文末注明「由 GitHub Trending CN 自动生成」，并附作者咨询业务广告。
+- **原项目复核**：kajisho5/ffmpeg-skill，MIT，约 **1.36 万 star**（文中写 10058），最近提交 12-02，仍在活跃更新。
+- **中文版**：https://github.com/yangshun2005/ffmpeg-skill-cn ，MIT，**第三方个人翻译**（非原作者、非 fork），11-23 建仓、0 star；README 翻译于 11-23，顶部加了标明「非原文」的中文快速上手导读；作者自己说翻译 QA 没走完，术语可能不统一。代码仍以原项目为准，遇到问题去原项目查 Issue。
+- **本篇补充的细节**：
+  - **MCP 模式默认只公布 12 个核心工具**（`tools/list`），省客户端上下文；要全部 42 个设 `FFMPEG_SKILL_MCP_FULL=1`；无论哪种模式都能用 `tools/call` 按名称调用任一工具。作者建议别一上来开全量。
+  - 审片页命令：`npx ffmpeg-skill review project.json --result run.json`，本地 HTML 展示素材来源、每步检查、带平台安全区的手机框结果和时间线；按片段/字幕编号写修改意见，复制回 Agent。界面支持中英日韩。
+  - 典型参数：去静音 `--threshold -35`；响度 `-I -14 --tp -1`（流媒体平台常用响度标准）；卡拉 OK 字幕 `--animate pop --karaoke`；竖屏 `--aspect 9:16 --fit crop`。
+  - CI 覆盖 FFmpeg 6.1 / 7.1 / 8 / 9。
+  - 落地顺序建议：先跑通 probe → 剪切 → 审片页最短链路，再上多机位和 HDR。
+- **本篇有误**：文中说「原文没说要自动装 FFmpeg，得自己先备好」——实际 `npx ffmpeg-skill setup` 会通过 brew / winget / apt 安装缺失的 FFmpeg（见上文「上手」），不想动系统包管理器才用 `--no-ffmpeg`。
