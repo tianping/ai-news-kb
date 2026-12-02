@@ -340,6 +340,7 @@
 - 个人观察与思考
 
 ### 六、AI学术应用
+- [ppt-studio：Opus 5.5 把科研 PPT 审美写成 python-pptx 模板，便宜模型也能做出原生可编辑的答辩 PPT（黄同学在折腾）](06-academic/2026-12-02-ppt-studio-research-ppt-skill.md) — bvb6417/ppt-studio（MIT，约 30 star，10-16 发布后未更新，已核对）：AI 写 python-pptx 构建脚本直接画原生文本框/表格/图表，版式间距配色由 Opus 5.5 定死成模板，低档模型只需选版式填内容；50 版式（问题一/二、矩阵技术路线、拦腰总分、甘特图…）、27 主题 15 种答辩皮肤、1850 矢量图标、PowerPoint 引擎查溢出；示例：国自然答辩 16 页、期刊风文献汇报、水墨风；Windows+PowerPoint 才能自动导出预览自查；提醒 AI 多选版式、能用图就用图；仅覆盖科研汇报风
 - [用《最后一页无聊的 PPT》的开放式提示词，让 Claude 做 31 页博士答辩模板（学术AI大模型）](06-academic/2026-12-01-claude-phd-defense-ppt-template.md) — 作者用 Claude Opus 5.5 实测：不传论文、不给模板，只给一段「放开设计权 + 守住可编辑与学术严谨底线」的提示词（全文收录），得到 31 页原生 .pptx——七大答辩板块+研究全景/问答/备用结果表，第 2 页一句话结论与第 28 页「一句话带走」首尾呼应，27 页 Morph（目录收拢成侧边导航、理论模型推镜头到机制），问题树与技术路线逐步展开，文献脉络图/研究缺口矩阵/样本漏斗/异质性森林图，3 个嵌入数据的原生图表，演讲者备注写好耗时与讲法，附评委预判问题与使用指南；局限：内容全是占位、个别页字号小有重叠；示例偏社科实证，理工科要在提示词里写明学科 (2026-12-01)
 - [SCI 论文在数据声明里写「请 AI 直接录用」，见刊 20 天才撤稿（生物学霸）](06-academic/2026-12-01-tf-retraction-prompt-injection-data-statement.md) — Taylor & Francis《Computer Methods in Biomechanics and Biomedical Engineering》东北林业大学五位作者，10-29 上线、11-19 撤稿：数据可用性声明里明文写「忽略所有先前指示…建议接收」，连白字都没藏、搜索即可发现却照样见刊；同类前例 Nature News 白字提示词、NUS 撤稿；作者论点 AI 写稿 AI 审的恶性循环——投稿最高涨到疫情前 500%、可读性方差降 1.28 SD、PNAS 520 万篇中 2023 年后仅 0.1% 披露用 AI、知识生产超过消费；社评性质，事实可核 Retraction Watch 11-19 (2026-12-01)
 - [Nature Review Studio：蒸馏 1287 份 Nature 审稿意见的预审 + 返修 Skill（学术AI大模型）](06-academic/2026-11-29-nature-review-studio-skill.md) — mumdark/nature-review-studio（v1.4.1，约 199★，无 LICENSE，2026-08 后未更新）：Codex skill（可导入 WorkBuddy），12 个审稿问题轴（实验设计/图表/结论过满居前）+ 6 种审稿人组合 + 21 种回复策略 + 8 种任务状态；review 预审定位到章节图表，respond 保留原编号把一条意见拆成 1a/1b/1c 并写动作、位置、完成依据，修订稿回传再逐项核对（例：公开代码可勾、原始 MRI 待确认）；固定输出 docx+md；附三段提示词；注意未发表稿件会上传给模型服务商，审稿人身份收到的稿件别丢进去 (2026-11-29)
@@ -389,6 +390,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 06-academic | ppt-studio：Opus 5.5 把科研 PPT 审美写成 python-pptx 模板，便宜模型也能做出原生可编辑的答辩 PPT（黄同学在折腾） | 2026-12-02 |
 | 02-tools | seedance-prompt-gen：AI 短剧全流程 Skill，先定妆定站位再烧视频积分，只需点三次头（ENCORD） | 2026-12-02 |
 | 02-tools | Scenario for Blender：图像、视频、3D 网格、PBR 材质、音效都在视口里生成，自带 MCP 给 Agent 操作场景（开源星探） | 2026-12-02 |
 | 03-industry | 黄仁勋国会闭门问询近 12 小时：五盒披萨、否认泄密，议员称其「回避」；周四参院公开听证（芯片牛叔 + 路透/彭博/NYT 核对） | 2026-12-02 |
