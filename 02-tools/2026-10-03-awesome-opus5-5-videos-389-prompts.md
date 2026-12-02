@@ -66,3 +66,13 @@
 
 - 同类 Opus 5.5 视频：`2026-09-26-opus55-video-workflows.md`（比特心流方法论）、`2026-09-30-opus55-dinosaur-sci-animation.md`、`2026-09-30-opus55-room-400-years-video-case.md`、`2026-10-03-opus55-video-10-cases-roundup.md`（十大案例合集，同天收藏）
 - 本文核心增量：389 条清单 + Skillry 站点 + 新手三步出片的具体提示词模板（单文件 HTML + MediaRecorder 录制按钮）+ 成本数据
+
+## 更新（2026-12-02，第二篇同主题文章 + 仓库复核）
+
+- **第二篇来源**：微信公众号「熹微自渡」（拾品号导航），2026-10-20，《awesome-opus5-5-videos：418个复刻案例》，https://mp.weixin.qq.com/s/SeJ_Uuljs5NuPEosM558-Q 。内容是仓库 README 的介绍，没有新方法，只记数字变化。
+- **仓库**：https://github.com/yihui-dev/awesome-opus5-5-videos ，MIT，2026-09-27 建仓。
+- **规模变化**：389 条 → **703 条提示词**（`prompts/` 和 `data/videos.json`），其中 **418 条**在 Skillry 有在线复刻、可与原作并排对比；10-12 一次加了 285 条提示词和 10 个视频。另精选 100 个复刻视频，各对应一条不同提示词。
+- **分类数字注意**：文章写的「58 动态图形 / 16 解释动画 / 14 3D 场景 / 12 游戏与互动」只是 README 首页展示的数量，不是全部；全量分类看 Skillry 页面（10-03 版为动效 223 / 3D 51 / 游戏 68 / 讲解 47）。
+- **star**：文章写 6775（10 月中），12-02 复核约 **1.7 万**。
+- **最近提交 2026-10-13**，此后约 7 周没有更新；文章「更新频繁」的说法已过时。
+- 每条附技术标签（Canvas、SVG、GSAP、Three.js、GLSL、WebGL、Web Audio），可按想要的效果反查；没有公开提示词的条目只链接到创作者原帖。
