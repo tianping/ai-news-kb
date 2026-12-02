@@ -33,6 +33,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [Scenario for Blender：图像、视频、3D 网格、PBR 材质、音效都在视口里生成，自带 MCP 给 Agent 操作场景（开源星探）](02-tools/2026-12-02-scenario-blender-plugin-ai-studio-mcp.md) — scenario-labs/blender-plugin（GPL-3.0，约 1.6K star，Blender 5.0+，已核对）：PATINA 一次出五张无缝 PBR 贴图、本地 MCP 127.0.0.1:9876 供 Claude Code/Codex/Cursor 操作场景、Blockout 文字→灰盒四档密度、场景捕捉+风格参考出风格化图和视频、文/图/多视角生成 mesh 并就地编辑、音频进 Sequencer、360/HDRI、JSON Film 任务；⚠️ 插件开源但生成全走 Scenario 云端，需账号 API Key 并消耗付费 credits，原文「不调用云端 API」有误导；84 分钟「Hadal」演示未核实
 - [Pocket City & Pocket Nature：把地图上任意地点变成可交互的手绘等距微缩沙盘（梧桐GIS）](02-tools/2026-12-02-pocket-city-isometric-diorama-skill.md) — April Zhu 的 Agent Skill（Claude Code/Codex，curl 官网 tar 包安装，无官方 GitHub）：说出城市、地点、范围，自动抓 OSM（自然景观加高程）并调研气候节庆，生成单文件 HTML 手绘等距沙盘，可旋转缩放、切季节节庆，人车船会动；⚠️ 原文称「开源」不准确，许可证为 PolyForm Noncommercial 1.0.0，商用需付费 All Access
 - [srt-whiteboard-animation：字幕文件丢给 Agent，自动做白板手绘动画（不会笑青年）](02-tools/2026-12-01-srt-whiteboard-animation-skill.md) — geeklee/srt-whiteboard-animation（MIT，约 6K star，已核对；同名 fork 很多认准 geeklee）：SRT 按 25–35 秒拆幕→分镜配图策略→统一线稿（米黄纸 #F5EBD7、深灰线、少量红橙蓝）→annotation.json 按字幕事件排出场顺序（铺垫→主体→动作→结果，protectedRegions 防遮挡穿帮）→浏览器预览台调整→手握笔先 ink 后 color 逐幕渲染→合并；每步停下等确认；skill 内 .venv 装 opencv/numpy/av，线稿靠 Agent 自身生图；作者用 WorkBuddy 实测两幕 30 秒工业革命简史；无配音需另做 TTS，适合短科普 (2026-12-01)
 - [Affinity 3.3：Canva 免费的三合一设计软件，对标 Adobe（一刻设计 + 官方资料核对）](02-tools/2026-12-01-affinity-3-3-free-design-suite.md) — Photo/Designer/Publisher 合并为官方永久免费应用（Win/Mac，需 Canva 账号，仅云端 AI 收费），可导入 PSD/INDD；3.3（2026-09-15，60+ 项）：Mask/Deform（骨骼链改姿势）、Blend Tool、G2 曲线能量、RAW 全局预设与天文堆栈、Scripting Studio、OCIO 2.5；⚠️ 原文分发第三方「免登录解锁版」，未收录，请走官网下载 (2026-12-01)
@@ -387,6 +388,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | Scenario for Blender：图像、视频、3D 网格、PBR 材质、音效都在视口里生成，自带 MCP 给 Agent 操作场景（开源星探） | 2026-12-02 |
 | 03-industry | 黄仁勋国会闭门问询近 12 小时：五盒披萨、否认泄密，议员称其「回避」；周四参院公开听证（芯片牛叔 + 路透/彭博/NYT 核对） | 2026-12-02 |
 | 02-tools | Pocket City & Pocket Nature：把地图上任意地点变成可交互的手绘等距微缩沙盘（梧桐GIS） | 2026-12-02 |
 | 06-academic | 用《最后一页无聊的 PPT》的开放式提示词，让 Claude 做 31 页博士答辩模板（学术AI大模型） | 2026-12-01 |
