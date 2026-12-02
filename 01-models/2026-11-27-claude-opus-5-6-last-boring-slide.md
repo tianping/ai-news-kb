@@ -5,7 +5,7 @@
 - **URL**：https://mp.weixin.qq.com/s/37oyiomvkSeGlFAZwBY-6g
 - **分类**：01-models（模型传闻 / 能力观察）
 - **作品链接**：https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah （《The Last Boring Slide》）
-- **相关**：[Video as Code：用代码生成 MG 动画](../02-tools/2026-10-20-video-as-code-claude-motion-fotor-agent.md)、[SenseNova Code2Video](../02-tools/2026-11-25-sensenova-code2video-open-source.md)、[OpenMontage](../02-tools/2026-10-28-openmontage-agentic-video-production.md)
+- **相关**：[Video as Code：用代码生成 MG 动画](../02-tools/2026-10-20-video-as-code-claude-motion-fotor-agent.md)、[SenseNova Code2Video](../02-tools/2026-11-25-sensenova-code2video-open-source.md)、[OpenMontage](../02-tools/2026-10-28-openmontage-agentic-video-production.md)、[用同一思路做 31 页博士答辩 PPT 模板](../06-academic/2026-12-01-claude-phd-defense-ppt-template.md)
 
 > ⚠️ **Opus 5.6 尚未正式发布**。「用户在 Opus 5.5 里被分到隐蔽测试的 5.6」的说法来自 X 上的网友和爆料博主，Anthropic 没有官方确认；文中作品是网友自述用 5.6 做的，无法独立验证模型身份。按传闻和社区案例记录。
 
