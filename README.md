@@ -33,6 +33,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [Forma：给 Agent 用的纯 Rust 3D 建模引擎，替代 headless Blender（开源星探）](02-tools/2026-12-04-forma-agent-3d-modeling-engine-rust.md) — wrong-nebula/forma（GPL-3.0，12-02 建仓约 7.4K star，npm forma-3d 0.4.5，已核对）：Forma-Pipe 管道 DSL + 语义选择器免顶点索引、严格水密布尔、事务快照回滚；MCP 仅 eval/inspect/tx/export 四工具（README 标 900 token）；零 GPU 四视角 PNG 与尺寸标注 SVG 工程图；原生约 1.7MB/WASM 约 0.8MB，冷启动导出 GLB 15.3ms vs Blender 1306.8ms，Token 平均省 3.49 倍（原文「1/5」偏乐观）；⚠️ 多面体网格内核，STEP 只是平面面片无解析曲面/NURBS，数字均为作者自测 (2026-12-04)
 - [seedance-prompt-gen：AI 短剧全流程 Skill，先定妆定站位再烧视频积分，只需点三次头（ENCORD）](02-tools/2026-12-02-seedance-prompt-gen-ai-short-drama-skill.md) — enzoyoyo/seedance-prompt-gen（MIT，v7.0.1，11-25 刚建仓约 16 star，已核对；install.sh 给 Claude Code/Codex/Cursor/Gemini CLI 建软链接，支持 --dry-run）：剧本→定妆→站位首帧→Seedance 2.5 出片→配音双语字幕存本地，崩图先拦下重画防换脸站反白烧积分；三档准备（无密钥聊剧本/加 FFmpeg 成片/按需填密钥或用网页版）；作者搭配 Fable 5.2 指挥、Gemini 写剧本、Flow（Nano Banana 2.1）定妆、Seedance 2.5 Draft→高清；点三次头：定剧本、挑定妆站位、看 480p 小样；平台推荐带推广二维码
 - [Scenario for Blender：图像、视频、3D 网格、PBR 材质、音效都在视口里生成，自带 MCP 给 Agent 操作场景（开源星探）](02-tools/2026-12-02-scenario-blender-plugin-ai-studio-mcp.md) — scenario-labs/blender-plugin（GPL-3.0，约 1.6K star，Blender 5.0+，已核对）：PATINA 一次出五张无缝 PBR 贴图、本地 MCP 127.0.0.1:9876 供 Claude Code/Codex/Cursor 操作场景、Blockout 文字→灰盒四档密度、场景捕捉+风格参考出风格化图和视频、文/图/多视角生成 mesh 并就地编辑、音频进 Sequencer、360/HDRI、JSON Film 任务；⚠️ 插件开源但生成全走 Scenario 云端，需账号 API Key 并消耗付费 credits，原文「不调用云端 API」有误导；84 分钟「Hadal」演示未核实
 - [Pocket City & Pocket Nature：把地图上任意地点变成可交互的手绘等距微缩沙盘（梧桐GIS）](02-tools/2026-12-02-pocket-city-isometric-diorama-skill.md) — April Zhu 的 Agent Skill（Claude Code/Codex，curl 官网 tar 包安装，无官方 GitHub）：说出城市、地点、范围，自动抓 OSM（自然景观加高程）并调研气候节庆，生成单文件 HTML 手绘等距沙盘，可旋转缩放、切季节节庆，人车船会动；⚠️ 原文称「开源」不准确，许可证为 PolyForm Noncommercial 1.0.0，商用需付费 All Access
@@ -390,6 +391,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | Forma：给 Agent 用的纯 Rust 3D 建模引擎，替代 headless Blender（开源星探） | 2026-12-04 |
 | 06-academic | ppt-studio：Opus 5.5 把科研 PPT 审美写成 python-pptx 模板，便宜模型也能做出原生可编辑的答辩 PPT（黄同学在折腾） | 2026-12-02 |
 | 02-tools | seedance-prompt-gen：AI 短剧全流程 Skill，先定妆定站位再烧视频积分，只需点三次头（ENCORD） | 2026-12-02 |
 | 02-tools | Scenario for Blender：图像、视频、3D 网格、PBR 材质、音效都在视口里生成，自带 MCP 给 Agent 操作场景（开源星探） | 2026-12-02 |
