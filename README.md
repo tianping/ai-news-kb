@@ -228,6 +228,7 @@
 - 今日之事，终成历史
 
 ### 三、行业动态
+- [韩国男子跟 Claude 吵架扬言炸总部，Anthropic 报给 FBI，警察带特警上门（法治日报 + Korea Herald 核对）](03-industry/2026-12-05-claude-bomb-threat-korea-fbi-police.md) — 南杨州 40 多岁男子 11-24 嫌 Claude 回答不好，扬言炸 Anthropic 总部、寄爆炸物；Anthropic 把对话和用户信息报 FBI，FBI 经国际警务协作转韩国警察厅，按 IP 锁定住址，12-02 约 11 点上门搜查、特警待命，未发现爆炸物，男子称气头上开玩笑；未立案，警方评估私下对 AI 说的威胁是否构成犯罪；补充：隐私政策允许在死亡或严重人身伤害风险的紧急情况下向执法披露，10 月美国已有女子因对 Claude 威胁警长办公室被起诉；标题「AI 举报」不准确，是公司上报；提醒：AI 对话不是私密日记 (2026-12-05)
 - [NSA 紧急催换后量子密码、九家科技公司联署：AI 先于量子计算机逼着互联网「换锁」（DeepTech深科技）](03-industry/2026-12-04-nsa-ai-crypto-pqc-migration-alert.md) — （已核对 NSA/CISA/Anthropic/Filippo/Cloudflare/Fortune 一手来源）：12-01/02 NSA 公告称前沿 AI 公司闭门通报「影响部分在用密码系统」的新发现，ONCD/NSA/CISA 联合声明称尚非迫在眉睫的广泛威胁；Amazon/Anthropic/Apple/Cloudflare/Google/Meta/Microsoft/OpenAI/Oracle 九家联署支持尽快迁 ML-KEM/ML-DSA；比特币跌约 15%（6 万→5.1 万美元）；Filippo 据 NSA 排查清单推断 P-256/X25519/Ed25519 等 256 位曲线可能已被经典攻击削弱，RSA/P-384 可过渡，格密码标准无恙；Anthropic Mythos 60 小时将 HAWK 密钥强度约减半、11-30 格密码论文属「银河算法」；Cloudflare 全面后量子提前到 2027（73% 人类连接已 PQ）；争议：闭门通报无法独立验证 (2026-12-04)
 - [黄仁勋国会闭门问询近 12 小时：五盒披萨、否认泄密，议员称其「回避」；周四参院公开听证（芯片牛叔 + 路透/彭博/NYT 核对）](03-industry/2026-12-02-jensen-huang-house-closed-door-12-hours.md) — 12-01 众议院外交委+中国委闭门问询从早 9 点断续近 12 小时（原估 7 小时，彭博：五盒 Andy's Pizza）；书面声明称未泄露敏感信息、不知 Alice Huang 是线人、为私生活道歉、管制别一刀切；原文称「闯过第一关」，但路透报道 Moolenaar 称其国家安全可信度严重受损，议员说他对 Megaspeed 输华芯片、安全许可申报义务等一再称不知情，还被问 2500 万美元宴会厅捐款与 H200 获批的时间关系，Meeks 称其常删短信；同日 GTC DC 约 15 项发布（SpaceX Kyber Galaxy 轨道计算 2027 发射、GB300 prefill + Cerebras CS-3 decode、Nemotron 4、DSX POD 14 天部署）；12-03 参院银行委员会公开作证
 - [黄仁勋复职后首次全员大会：WIRED 审阅的发言英文全文 + 中译（综编）](03-industry/2026-11-26-jensen-huang-first-all-hands-after-return-full-quotes.md) — 2026-11-24 复职次日一小时全员会（六天内第二场），引语出自 WIRED 审阅的会议记录，笔记收录英文原句 + 中译：每天 90 分钟心理治疗；驳斥「科技 bro 穿好外套就凌驾法律与行为准则」；关键张力——「不会被容忍」不等于一违规就走人、要看事实与具体情况由管理层决定；承认管理强度做过头会伤人贬人夺人话语权；承诺为公司女性维持安全环境；不相信接班人计划（称缺陷在人们的理解、自称史上任职最久科技 CEO）、公司无他也能执行交付；否认政府高层施压复职，称特朗普「非常非常热爱我们公司」「他是我的总统，下一任也一样」，但「我们是政治立场最中立的公司、把政治带回家谈」。中文报道补充：开场认错「我对洛莉不忠」、部分行为准则条文由他本人撰写、辞呈对应 SEC 文件 nvda20261111、60 多名直接下属且 60 位高层任一人可接替、HR 每月向董事会汇报对他的反馈、周二股价跌 7%（周一涨 31%）、董事长 Harvey Jones 声明、下周赴国会听证。备注：WIRED 为摘录合集非逐字全文，公众号系综编非一手 (2026-11-26)
@@ -392,6 +393,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 03-industry | 韩国男子跟 Claude 吵架扬言炸总部，Anthropic 报给 FBI，警察带特警上门（法治日报 + Korea Herald 核对） | 2026-12-05 |
 | 03-industry | NSA 紧急催换后量子密码、九家科技公司联署：AI 先于量子计算机逼着互联网「换锁」（DeepTech深科技） | 2026-12-04 |
 | 02-tools | Forma：给 Agent 用的纯 Rust 3D 建模引擎，替代 headless Blender（开源星探） | 2026-12-04 |
 | 06-academic | ppt-studio：Opus 5.5 把科研 PPT 审美写成 python-pptx 模板，便宜模型也能做出原生可编辑的答辩 PPT（黄同学在折腾） | 2026-12-02 |
