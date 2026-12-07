@@ -228,6 +228,7 @@
 - 今日之事，终成历史
 
 ### 三、行业动态
+- [黄仁勋参议院银行委员会公开听证全文中译：25 位议员轮番质询 Megaspeed、黄乐、新加坡收入与特朗普关系（法理读书）](03-industry/2026-12-07-jensen-huang-senate-banking-hearing-full-transcript.md) — 12-03 参院银行委员会公开听证（已核对 banking.senate.gov / AP / CNBC），收录约 4.6 万字完整中译：黄仁勋坚称 Megaspeed 未转运、泄漏在「客户的客户」，从未向黄乐提供敏感信息、未收到防御性简报；新设首席合规官/全球情报团队/Fleet Intelligence；沃伦追问「清点每一颗芯片」与特朗普「无违法证据」帖子谁说真话；免职 11 天内特朗普两通、万斯一通电话；安全许可表由他人代填、培训只记得一个视频；新加坡 22% 收入停报（两年 20 亿→230 亿美元）；Blackwell 在上海/深圳现身；哈格蒂给继任规划打 F；远程访问与实物「基本没有差别」；议员要求传唤董事会；译文以「东方大国」代指中国，非官方逐字稿 (2026-12-07)
 - [韩国男子跟 Claude 吵架扬言炸总部，Anthropic 报给 FBI，警察带特警上门（法治日报 + Korea Herald 核对）](03-industry/2026-12-05-claude-bomb-threat-korea-fbi-police.md) — 南杨州 40 多岁男子 11-24 嫌 Claude 回答不好，扬言炸 Anthropic 总部、寄爆炸物；Anthropic 把对话和用户信息报 FBI，FBI 经国际警务协作转韩国警察厅，按 IP 锁定住址，12-02 约 11 点上门搜查、特警待命，未发现爆炸物，男子称气头上开玩笑；未立案，警方评估私下对 AI 说的威胁是否构成犯罪；补充：隐私政策允许在死亡或严重人身伤害风险的紧急情况下向执法披露，10 月美国已有女子因对 Claude 威胁警长办公室被起诉；标题「AI 举报」不准确，是公司上报；提醒：AI 对话不是私密日记 (2026-12-05)
 - [NSA 紧急催换后量子密码、九家科技公司联署：AI 先于量子计算机逼着互联网「换锁」（DeepTech深科技）](03-industry/2026-12-04-nsa-ai-crypto-pqc-migration-alert.md) — （已核对 NSA/CISA/Anthropic/Filippo/Cloudflare/Fortune 一手来源）：12-01/02 NSA 公告称前沿 AI 公司闭门通报「影响部分在用密码系统」的新发现，ONCD/NSA/CISA 联合声明称尚非迫在眉睫的广泛威胁；Amazon/Anthropic/Apple/Cloudflare/Google/Meta/Microsoft/OpenAI/Oracle 九家联署支持尽快迁 ML-KEM/ML-DSA；比特币跌约 15%（6 万→5.1 万美元）；Filippo 据 NSA 排查清单推断 P-256/X25519/Ed25519 等 256 位曲线可能已被经典攻击削弱，RSA/P-384 可过渡，格密码标准无恙；Anthropic Mythos 60 小时将 HAWK 密钥强度约减半、11-30 格密码论文属「银河算法」；Cloudflare 全面后量子提前到 2027（73% 人类连接已 PQ）；争议：闭门通报无法独立验证 (2026-12-04)
 - [黄仁勋国会闭门问询近 12 小时：五盒披萨、否认泄密，议员称其「回避」；周四参院公开听证（芯片牛叔 + 路透/彭博/NYT 核对）](03-industry/2026-12-02-jensen-huang-house-closed-door-12-hours.md) — 12-01 众议院外交委+中国委闭门问询从早 9 点断续近 12 小时（原估 7 小时，彭博：五盒 Andy's Pizza）；书面声明称未泄露敏感信息、不知 Alice Huang 是线人、为私生活道歉、管制别一刀切；原文称「闯过第一关」，但路透报道 Moolenaar 称其国家安全可信度严重受损，议员说他对 Megaspeed 输华芯片、安全许可申报义务等一再称不知情，还被问 2500 万美元宴会厅捐款与 H200 获批的时间关系，Meeks 称其常删短信；同日 GTC DC 约 15 项发布（SpaceX Kyber Galaxy 轨道计算 2027 发射、GB300 prefill + Cerebras CS-3 decode、Nemotron 4、DSX POD 14 天部署）；12-03 参院银行委员会公开作证
@@ -393,6 +394,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 03-industry | 黄仁勋参议院银行委员会公开听证全文中译：25 位议员轮番质询 Megaspeed、黄乐、新加坡收入与特朗普关系（法理读书） | 2026-12-07 |
 | 03-industry | 韩国男子跟 Claude 吵架扬言炸总部，Anthropic 报给 FBI，警察带特警上门（法治日报 + Korea Herald 核对） | 2026-12-05 |
 | 03-industry | NSA 紧急催换后量子密码、九家科技公司联署：AI 先于量子计算机逼着互联网「换锁」（DeepTech深科技） | 2026-12-04 |
 | 02-tools | Forma：给 Agent 用的纯 Rust 3D 建模引擎，替代 headless Blender（开源星探） | 2026-12-04 |
