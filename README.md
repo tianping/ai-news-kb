@@ -33,6 +33,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [即梦公开爆款 AI 短剧《丑狐》《持械入宋》工程画布：角色一致性与站位连续的做法（AI无书馆）](02-tools/2026-12-09-jimeng-ai-short-drama-canvas-chouhu-workflow.md) — 11-29 起即梦首页免费看《丑狐》第五集完整画布（参考图/关键镜头/节点连线/逐镜提示词），《持械入宋》画布也已上线（已核澎湃/什么值得买/21 经济网）；四招：脸部特写+正侧背全身分开做参考、先定关键帧再补前后镜、提示词面板参考素材与文字一起带、群像先挑一眼可分的组合且全景放段尾接下一段；附「送信人进驿站」关键帧+三镜头视频提示词两遍练习；播放量数字为转述；文章带即梦推广性质 (2026-12-09)
 - [Forma：给 Agent 用的纯 Rust 3D 建模引擎，替代 headless Blender（开源星探）](02-tools/2026-12-04-forma-agent-3d-modeling-engine-rust.md) — wrong-nebula/forma（GPL-3.0，12-02 建仓约 7.4K star，npm forma-3d 0.4.5，已核对）：Forma-Pipe 管道 DSL + 语义选择器免顶点索引、严格水密布尔、事务快照回滚；MCP 仅 eval/inspect/tx/export 四工具（README 标 900 token）；零 GPU 四视角 PNG 与尺寸标注 SVG 工程图；原生约 1.7MB/WASM 约 0.8MB，冷启动导出 GLB 15.3ms vs Blender 1306.8ms，Token 平均省 3.49 倍（原文「1/5」偏乐观）；⚠️ 多面体网格内核，STEP 只是平面面片无解析曲面/NURBS，数字均为作者自测 (2026-12-04)
 - [seedance-prompt-gen：AI 短剧全流程 Skill，先定妆定站位再烧视频积分，只需点三次头（ENCORD）](02-tools/2026-12-02-seedance-prompt-gen-ai-short-drama-skill.md) — enzoyoyo/seedance-prompt-gen（MIT，v7.0.1，11-25 刚建仓约 16 star，已核对；install.sh 给 Claude Code/Codex/Cursor/Gemini CLI 建软链接，支持 --dry-run）：剧本→定妆→站位首帧→Seedance 2.5 出片→配音双语字幕存本地，崩图先拦下重画防换脸站反白烧积分；三档准备（无密钥聊剧本/加 FFmpeg 成片/按需填密钥或用网页版）；作者搭配 Fable 5.2 指挥、Gemini 写剧本、Flow（Nano Banana 2.1）定妆、Seedance 2.5 Draft→高清；点三次头：定剧本、挑定妆站位、看 480p 小样；平台推荐带推广二维码
 - [Scenario for Blender：图像、视频、3D 网格、PBR 材质、音效都在视口里生成，自带 MCP 给 Agent 操作场景（开源星探）](02-tools/2026-12-02-scenario-blender-plugin-ai-studio-mcp.md) — scenario-labs/blender-plugin（GPL-3.0，约 1.6K star，Blender 5.0+，已核对）：PATINA 一次出五张无缝 PBR 贴图、本地 MCP 127.0.0.1:9876 供 Claude Code/Codex/Cursor 操作场景、Blockout 文字→灰盒四档密度、场景捕捉+风格参考出风格化图和视频、文/图/多视角生成 mesh 并就地编辑、音频进 Sequencer、360/HDRI、JSON Film 任务；⚠️ 插件开源但生成全走 Scenario 云端，需账号 API Key 并消耗付费 credits，原文「不调用云端 API」有误导；84 分钟「Hadal」演示未核实
@@ -396,6 +397,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | 即梦公开爆款 AI 短剧《丑狐》《持械入宋》工程画布：角色一致性与站位连续的做法（AI无书馆） | 2026-12-09 |
 | 05-events | AI 找出密码学弱点的这一周：OpenAI/Anthropic 联合声明、MiniMax M4 暂缓开源、DeepSeek 三级开源门槛（梦寒君） | 2026-12-09 |
 | 05-events | Linux 内核的继任预案与维护者危机：conclave.rst、新人留存、AI 补丁冲击审核（涌现拐点） | 2026-12-09 |
 | 03-industry | 黄仁勋参议院银行委员会公开听证全文中译：25 位议员轮番质询 Megaspeed、黄乐、新加坡收入与特朗普关系（法理读书） | 2026-12-07 |
