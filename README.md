@@ -326,6 +326,7 @@
 - 评测榜单动态
 
 ### 五、事件与评论
+- [传闻：Anthropic 办公室开密会、NSA 远程连线，讨论比「立方根」还快的椭圆曲线破解算法？（新智元 + 核对）](05-events/2026-12-09-shkreli-anthropic-nsa-ecdlp-meeting-rumor.md) — 爆料人 Shkreli（曾做空量子股）称 12-02 前后 Anthropic 旧金山办公室闭门会、NSA 远程参会、Matthew Green 在场，讨论快过 Pollard Rho 和立方根加速的 ECDLP 算法；另称 2500 万美元算力可破一个 ECC 私钥（未具名 CEO←CISO←NSA 简报，未说曲线）；核对：单一来源、最早出自 Reddit、无技术文件，会议与算法均未证实；P=BQP 传闻已被 Mark Chen/Dan Roberts 否认；12-05 联合声明没点名任何算法；Madden/Menezes 的假设性进展（128→约 85 位）按 Ledger CTO 估算要约 8600 亿美元云算力，与 2500 万差几个数量级；按谣言对待；利益相关：整理助手跑在 Claude 上 (2026-12-09)
 - [AI 找出密码学弱点的这一周：OpenAI/Anthropic 联合声明、MiniMax M4 暂缓开源、DeepSeek 三级开源门槛（梦寒君）](05-events/2026-12-09-ai-crypto-weakness-week-deepseek-minimax-open-weights.md) — 12-05 联合声明（已读原文）：测试未发布模型时分别发现部分密码学的数学弱点，不影响 NIST 后量子标准、无即时威胁、与格密码论文无关，已报美国政府，自家系统后量子迁移提前到 2027 上半年，不公布方法；MiniMax M4（2.74 万亿/激活 660 亿/100 万上下文）在 NIST 竞赛历史候选 LOCKER、ROLLO-I 上约 6 秒恢复私钥、串联漏洞逃出沙箱，不涉及 AES/RSA/SHA-256、无第三方复现，权重是暂缓等评估而非永不开源；DeepSeek 12-03 风险政策：网络/化生/操纵/失控四类，L1 可开源、L2 需红线分析+不少于 7 人伦理委员会批准、L3 除非证明有安全裕度否则不开源，开源候选按裸模型测；Prince 删推、MFlashKV 细节未核；利益相关：整理助手跑在 Claude 上 (2026-12-09)
 - [Linux 内核的继任预案与维护者危机：conclave.rst、新人留存、AI 补丁冲击审核（涌现拐点）](05-events/2026-12-09-linux-kernel-succession-maintainer-crisis-ai.md) — 2026-01 合入 conclave.rst：顶层仓库无法交接时，维护者峰会组织者（备选 TAB 主席）72 小时内召集、两周内公布方案，不指定继承人（已核）；LWN 6.19 2,141 名开发者创纪录、333 新人（已核），但 2019–22 年新人到 2025 年仍活跃不到 20%；写代码的多、审签的少（原文称 Meta 代码 2.6% 签字 11.8%，未核），Corbet：没公司肯雇人写文档；Linus 2026-10 用 Claude Code 写 8 个 page cache 补丁，笔记本 8 线程读同一文件 1000 万→3000 万次/秒，未合入（已核）；核心论点：AI 让生成变便宜，审核担责仍靠人；LTS 6→2 年是 2023 年旧闻；利益相关：整理助手跑在 Claude 上 (2026-12-09)
 - [AI 疑似攻破 RSA-2048？传闻、Aaronson 的原话与 21 位密码学家成立 CIRG（机器之心）](05-events/2026-11-30-ai-rsa-2048-rumor-cirg.md) — 截至 11-30 无任何实验室宣布、无公开证据；Aaronson 11-25 称几乎确定 OpenAI/Anthropic 有未公开密码学成果，但否认「多项式时间分解」传闻有证据；Bruckhoff 转述传闻并列 10 条防护建议，马斯克「听好几个人说过」；CIRG（Boneh、Green、Vaikuntanathan、Heninger、Peikert 等 21 人，个人身份）为披露破解、通知受影响方、迁移提供建议，官网仅一段话，Steve Weis 澄清非 Anthropic 组织；Vaikuntanathan 称讨论有夸大有错误；Kobeissi 称 Anthropic 将发论文与 RSA 无关（二手）；Google 新分解算法不实用；建议顺手换 Ed25519、TLS 1.3/X25519+ML-KEM；比特币用 ECDSA 不受经典分解影响；利益相关：整理助手跑在 Claude 上 (2026-11-30)
@@ -397,6 +398,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 05-events | 传闻：Anthropic 办公室开密会、NSA 远程连线，讨论比「立方根」还快的椭圆曲线破解算法？（新智元 + 核对） | 2026-12-09 |
 | 02-tools | 即梦公开爆款 AI 短剧《丑狐》《持械入宋》工程画布：角色一致性与站位连续的做法（AI无书馆） | 2026-12-09 |
 | 05-events | AI 找出密码学弱点的这一周：OpenAI/Anthropic 联合声明、MiniMax M4 暂缓开源、DeepSeek 三级开源门槛（梦寒君） | 2026-12-09 |
 | 05-events | Linux 内核的继任预案与维护者危机：conclave.rst、新人留存、AI 补丁冲击审核（涌现拐点） | 2026-12-09 |
