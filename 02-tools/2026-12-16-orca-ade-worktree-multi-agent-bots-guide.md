@@ -5,7 +5,7 @@
 - **原文**：https://mp.weixin.qq.com/s/JAH3hyxPgxirQCWkN2YFDA
 - **分类**：02 工具与产品 / ADE（Agent 开发环境）/ 编程 Agent
 - **项目**：[stablyai/orca](https://github.com/stablyai/orca) · 官网 orca.dev
-- **相关**：[Mira：多机 Agent 集群 ADE（苍何，文中对比过 Orca）](2026-12-11-mira-ade-multi-agent-multi-machine.md)
+- **相关**：[Orca 一周体验：Slack 派活、协调者带 worker、不足（程序汪）](2026-12-16-orca-bots-coordinator-workers-review.md)（同一工具，那篇偏 Bots、编排和不足）· [Mira：多机 Agent 集群 ADE（苍何，文中对比过 Orca）](2026-12-11-mira-ade-multi-agent-multi-machine.md)
 
 > 核心思路：**一个任务 = 一个独立 Git Worktree + 一个或多个 Agent 会话 + 独立终端和内置浏览器**。Orca 不绑定模型，也不用另买订阅，直接接管本机已登录的 Claude Code、Codex、Antigravity、Cursor CLI、DeepSeek 等，把「单窗口排队等 AI」变成「多 Agent 并行交付」。
 
