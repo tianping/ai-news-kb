@@ -2,6 +2,7 @@
 
 - [AI 领域进展知识库](README.md)
 - [01 模型发布](01-models/)
+  * [商汤 SenseNova 6.9 Flash 实测：Flash 模型直接写 3D 网页、Blender 脚本和代码视频（苍何 + 核对）](01-models/2026-12-16-sensenova-6-9-flash-3d-code2video.md) — 12-14 发布，主打 3D 创作（协同 Blender）与 Code2Video；作者实测手绘平面图→交互 3D 卧室、钱币史 3D 科普页、微缩城市沙盘、机械腕表、Blender 无人船（约 12 元）、30 秒 2D 动画与一镜到底、像素地牢游戏；已核 API 输入 ¥1/M、输出 ¥4/M、缓存 ¥0.1/M，官方自报 DeepSWE 等领先 1T 以内模型，RSI 训练提速 10 倍、PD 分离推理吞吐 5 倍，摩尔线程/寒武纪/沐曦已适配，目标 2027H1 国产芯片承载 ≥80% 推理；参数量未公开、未见开源；厂商邀测稿
   * [未发布的 Claude Opus 5.6 被灰度测出：《最后一张无聊的 PPT》与一批纯代码动画（APPSO）](01-models/2026-11-27-claude-opus-5-6-last-boring-slide.md) — 传闻未官方确认：@fluxxrider 称在 Opus 5.5 里被分到隐蔽测试的 Opus 5.6（xhigh），一段提示词 42 分钟做出可交互、电影运镜的网页 PPT，X 上千万浏览，折合约 90 美元；网友案例：鹈鹕骑车 SVG 碰撞测试与热血预告片、木刻版画展开成 3D 的声画联动 HTML、从零写 WebGPU 渲染器、118 秒 41 镜头龙珠风短片（画面配乐演唱全由代码）；视频四路线 Python/Motion Canvas/Three.js/Blender；顺带：Karpathy 用 Opus 5.5 medium+ultracode 7 小时约 4.5 万行做《文明》风美国数据地图；模型身份靠自述
   * [FLUX 3 Image Klein 开源：5.6B 参数、8G 显存可跑、原生 4K（源见卓识）](01-models/2026-10-17-flux-3-image-klein-open-weights.md) — BFL 开源 5.6B 统一生图/改图/多参考模型：0–1000 坐标框排版、无遮罩像素级指令编辑、原生 4K、15 种画幅；Base 与步数蒸馏双版本，Day-0 支持 ComfyUI/Diffusers；年营收 <500 万美元免费商用
   * [Qwen-Image-2.1-Uncensored-GGUF：社区魔改本地生图版，下载破 200 万（高老三聊AI）](01-models/2026-10-17-qwen-image-2-1-uncensored-gguf.md) — 社区（非阿里官方）基于 Qwen-Image-2.1 去生成限制 + GGUF 量化，支持 ComfyUI、适合消费级显卡/统一内存本地跑；HF 下载超 200 万、约 3.8K Likes；12-05 更新：仓库已改名 Qwen-Image-2.1-Turbo-Quantized，main 换成 8 步 Turbo 量化（上游 Turbo 本身无安全过滤），补编程论点拆解：官方榜 60.28 第 7、12 档格式怎么选、8GB 卡显存账、ComfyUI-GGUF 需 leejet fork
