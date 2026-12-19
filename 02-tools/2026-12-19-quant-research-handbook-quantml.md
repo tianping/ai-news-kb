@@ -6,7 +6,7 @@
 - **URL**：https://mp.weixin.qq.com/s/j2rz2EIMU2XfTe6F3oJ3Ew
 - **项目**：[QuantMLResearch/quant-handbook](https://github.com/QuantMLResearch/quant-handbook)（MIT，2026-10-27 建仓，最后推送 12-08，收藏时约 550 star、95 fork）· 网页版 https://www.quantml.cn/tutorial/
 - **分类**：02 工具与产品 / 量化教程
-- **相关**：[awesome-claude-trading 量化自学地图](2026-12-19-awesome-claude-trading-quant-learning-map.md)（入门级、美股 ETF 为主、配 Claude）· [PandaAI CLI 让 AI 助手操作期货账户](2026-12-19-pandaai-cli-agent-futures-trading.md)（执行端）
+- **相关**：[awesome-claude-trading 量化自学地图](2026-12-19-awesome-claude-trading-quant-learning-map.md)（入门级、美股 ETF 为主、配 Claude）· [PandaAI CLI 让 AI 助手操作期货账户](2026-12-19-pandaai-cli-agent-futures-trading.md)（执行端） · [Kronos 金融 K 线基础模型](../01-models/2026-12-19-kronos-financial-kline-foundation-model.md)（信号来源之一）
 - **性质**：作者团队的自我介绍。QuantML 同时经营付费社群，文末有引流。
 
 > 一句话：一套面向「买方或私募机构级」A 股量化的系统教程，8 个模块、31 讲，每讲配一个能独立运行的 Python 脚本，加上 85 项离线单元测试。主打把开源玩具代码里常见的「自欺欺人」逐一堵上：财报时间戳穿越、风格敞口裸奔、忽略 T+1、涨跌停和价格笼子、大资金冲击成本。和 awesome-claude-trading 比，它更深、更偏工程，也更本土化。
