@@ -34,6 +34,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [PandaAI 实盘执行接口 CLI：让本机 AI 助手查期货持仓、做委托预演、确认后报单（AI变革 + 核对）](02-tools/2026-12-19-pandaai-cli-agent-futures-trading.md) — PandaAI 专业版客户端 12-11 上线 CLI（证券时报已核）：本机 Agent（豆包工作/WorkBuddy 等）经 127.0.0.1 调客户端，用你已登录的 CTP 期货账户查权益持仓、查合约行情、做委托预演；下单默认 dry-run，带预演编号明确说「提交」才报单，预演 5 分钟过期，行情过期标 ready=false 拒绝预演，保证金以柜台实查为准；作者用 SimNow 仿真账户（2400 万）测：黄金 AU2702 两手限价成交 808.64、螺纹钢盘后被拦、PandaData SDK 跑豆粕 MA20 信号后只走到 PRECHECKED；配套 Qube 对话投研和 PandaData（SDK/MCP/API）；❌「便宜 2 个点省 400 块」算错，0.02 元/克 × 1000 × 2 = 40 元；⚠️ 标题说「实盘」其实是仿真资金；推广稿；注意提示注入与杠杆风险 (2026-12-19)
 - [Anthropic 开源 Rattle：代码带着证明一起发布、一路验证到 x86 机器码的新编程语言（新智元 + 仓库核对）](02-tools/2026-12-19-anthropic-rattle-verified-programming-language.md) — anthropics/rattle（Apache-2.0，12-17 建仓约 1.6 万 star，Research preview 不维护不收贡献；Sujay Jayakar/Ben Driscoll/Rohan Yadav）：Rust 风格系统语言，contract 提升为 MIR 证明义务，经验证的自举 O3 后端（媲美 LLVM O3）一路证到 x86-64 Linux 可执行文件；目标 debug 构建比 Rust 快 10 倍、增量 <100ms；demo：验证 zlib 约 1.5× libdeflate、验证光追大场景与 Embree 持平（0.9–1.0×，小场景慢 1.2–1.6×，原文「快 10%」挑了最好情况）、AnTT 检查 23 万条 Mathlib 定理与 1.4GB GRH 证明（未同行评审）、形式化 x86 模型 9 分钟启动 Linux 7.0 并跑 Doom；⚠️ 原文「编译通过即零崩溃」说过头：前端被信任、证明止于 x86/Linux 模型、资源耗尽可 abort；Klabnik「80% 一样」属实 (2026-12-19)
 - [Orca 一周体验：Slack 里派活回来一个 PR、协调者带多个 worker 并行、手机接管，以及不足（程序汪 + 核对）](02-tools/2026-12-16-orca-bots-coordinator-workers-review.md) — 同一工具第二篇，偏 Bots 与编排：Slack/Linear/GitHub 派活→自建工作区复现改码跑测提 PR，Needs you 等你拍板，定时/PR 打开/检查失败/webhook 触发，bot 设定记忆就是 SOUL.md/MEMORY.md；协调者拆任务给多个 worker 各跑不同 Agent，单个出错不拖垮；本机/SSH/单 worktree 云 VM，合盖不停；手机推送接管、行级批注只改一处、Design Mode；不足：只是调度层、并行烧额度快、发版快行为会变（官方称 changelog 才是功能清单）、源码构建需 Node 24、远程算力自备、Computer Use 要辅助功能权限；核对：今天 v1.4.312、约 18.86 万 star，原文「1.2 万 open issue」含 PR，实际约 8000 issue＋5900 PR，24 个 bot 模板 (2026-12-16)
 - [从零上手 Orca：多 Agent 并行开发（一任务一 Worktree）+ 专属 Bot 团队（胡瑞奇AI + 核对）](02-tools/2026-12-16-orca-ade-worktree-multi-agent-bots-guide.md) — stablyai/orca（MIT，约 18.8 万 star，v1.4.312，已核对）：一个任务＝独立 Git Worktree＋Agent 会话＋独立终端和内置浏览器，接管本机已登录的 Claude Code/Codex/Antigravity/Cursor CLI/DeepSeek，不另买订阅；三栏界面、Multi-Repo 项目、「使用量·所有代理」额度面板；Chat 与原生 CLI 同屏；内置 Chromium＋Design Mode 把 DOM/样式/截图批注塞回对话；Diff 面板行级 AI Notes 批量返修；Bots 常驻队友，可一键迁移 Hermes/OpenClaw/OpenBot 的 bot（源码确认读 ~/.openclaw），模板库含 PR 评审、Bug 调查、未评审的智能体工作、CI 失败等；orca.yaml 的 setup 脚本、wait-for-setup、sharedDirectories 共享 node_modules、.worktreeinclude 同步 .env；orca CLI、orca serve/SSH 远程、手机端配对；有匿名遥测可关；纯功能导览无对比 (2026-12-16)
@@ -412,6 +413,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | PandaAI 实盘执行接口 CLI：让本机 AI 助手查期货持仓、做委托预演、确认后报单（AI变革 + 核对） | 2026-12-19 |
 | 05-events | 微信截图马赛克疑似静默升级，GPT-6.3 Astra 不再能「猜出」打码文字（APPSO + 核对） | 2026-12-19 |
 | 03-industry | Anthropic 市值首破 2 万亿美元：上市不到一个月、纳入纳斯达克 100 前夜单日涨 12.8%（新智元 + 核对） | 2026-12-19 |
 | 02-tools | Anthropic 开源 Rattle：代码带着证明一起发布、一路验证到 x86 机器码的新编程语言（新智元 + 仓库核对） | 2026-12-19 |
