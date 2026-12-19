@@ -34,6 +34,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [openctp 发布 ctpcmd：把 CTP 期货接口封成命令行，一条「自然语言式」命令下单，JSON 输出方便脚本和 AI 调用（openctp + 仓库核对）](02-tools/2026-12-19-openctp-ctpcmd-cli-trading.md) — openctp（BSD-3，约 3K star，多柜台 CTPAPI 兼容 + 7×24 模拟环境可替代 SimNow）12-11 发布 ctpcmd：ctporder 交易（buy open 1 share of SHFE.ag2701 at 10000、平今、市价、撤单、查资金持仓委托成交）+ ctpprice 行情（多合约查询和订阅），股票期权版 ctpoptorder/ctpoptprice；JSON 输出（code/message/latency），brokers.xml 加 --channel 或环境变量配置；Win/Linux/macOS，接 SimNow、模拟环境、实盘；8 个 demo（批量下单、一键撤单、行情触发、监控）多为 AI 编写（GitHub 已核）；⚠️ 原文命令里的连字符是 U+2011，复制会失败；密码别写在命令行；没有预演或确认，给 AI Agent 用要只接仿真或自己加确认层 (2026-12-19)
 - [《量化研究手册》：8 模块 31 讲的开源 A 股买方量化工程教程，从 PIT 数据到 Barra 优化、事件驱动撮合和归因风控（QuantML + 仓库核对）](02-tools/2026-12-19-quant-research-handbook-quantml.md) — QuantMLResearch/quant-handbook（MIT，10-27 建仓约 550 star，网页版 quantml.cn/tutorial）：31 讲配 31 个 Python 脚本 + 85 项离线测试（已核）；Polars+DuckDB+Parquet、PIT 财报区分生效日和可用时刻、动态股票池缓冲期；市值平方根 WLS 中性化、Löwdin 对称正交化、Newey-West IC、伪 Alpha 市值审计；Purging+Embargo 交叉验证、LambdaMART 排序、TreeSHAP；Barra CNE5 风险模型 + cvxpy/Clarabel 优化、HRP；事件驱动复式记账回测、涨跌停和价格笼子、平方根冲击；Brinson-Fachler/Carino 归因、PSI 监控、三级熔断；⚠️ 原文没说：所有示例用合成教学数据，「全真撮合」指规则不是真实数据，实盘要自己接数据和柜台 (2026-12-19)
 - [awesome-claude-trading：免费开源的量化交易自学课程 + 13 个「不骗自己」的回测脚本，每页一键交给 Claude（码上快跑 + 仓库核对）](02-tools/2026-12-19-awesome-claude-trading-quant-learning-map.md) — RitOnchain/awesome-claude-trading（12-08 建仓约 4.7K star，代码 MIT、文字 CC BY 4.0，有中文 README）：7 阶段学习地图 + 30 天计划、44 条公开研究策略（想法/为什么/规则/怎么失效/原论文五栏）、13 个共用 qtlib 引擎的回测（下一根 K 线成交防偷看未来、默认 10bps 成本、最后 30% 留出集、--synthetic 随机数据自检：好策略在随机数据上不该亮眼）；每页 Ask Claude / Open in Claude Code 按钮预置提示词，Claude Code 有 /backtest 命令；❌ 原文说「自带数据离线跑」不对，离线只是随机数据，真实数据要联网从 Yahoo 下载，原文还漏了 pip install；⚠️ 作者自认是教学引擎：日线、简单成本、无滑点、Yahoo 数据有幸存者偏差 (2026-12-19)
 - [PandaAI 实盘执行接口 CLI：让本机 AI 助手查期货持仓、做委托预演、确认后报单（AI变革 + 核对）](02-tools/2026-12-19-pandaai-cli-agent-futures-trading.md) — PandaAI 专业版客户端 12-11 上线 CLI（证券时报已核）：本机 Agent（豆包工作/WorkBuddy 等）经 127.0.0.1 调客户端，用你已登录的 CTP 期货账户查权益持仓、查合约行情、做委托预演；下单默认 dry-run，带预演编号明确说「提交」才报单，预演 5 分钟过期，行情过期标 ready=false 拒绝预演，保证金以柜台实查为准；作者用 SimNow 仿真账户（2400 万）测：黄金 AU2702 两手限价成交 808.64、螺纹钢盘后被拦、PandaData SDK 跑豆粕 MA20 信号后只走到 PRECHECKED；配套 Qube 对话投研和 PandaData（SDK/MCP/API）；❌「便宜 2 个点省 400 块」算错，0.02 元/克 × 1000 × 2 = 40 元；⚠️ 标题说「实盘」其实是仿真资金；推广稿；注意提示注入与杠杆风险 (2026-12-19)
@@ -415,6 +416,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | openctp 发布 ctpcmd：把 CTP 期货接口封成命令行，一条「自然语言式」命令下单，JSON 输出方便脚本和 AI 调用（openctp + 仓库核对） | 2026-12-19 |
 | 02-tools | 《量化研究手册》：8 模块 31 讲的开源 A 股买方量化工程教程，从 PIT 数据到 Barra 优化、事件驱动撮合和归因风控（QuantML + 仓库核对） | 2026-12-19 |
 | 02-tools | awesome-claude-trading：免费开源的量化交易自学课程 + 13 个「不骗自己」的回测脚本，每页一键交给 Claude（码上快跑 + 仓库核对） | 2026-12-19 |
 | 02-tools | PandaAI 实盘执行接口 CLI：让本机 AI 助手查期货持仓、做委托预演、确认后报单（AI变革 + 核对） | 2026-12-19 |

@@ -7,7 +7,7 @@
 - **产品**：PandaAI（官网 pandaaiquant.com；GitHub 组织 [PandaAI-Tech](https://github.com/PandaAI-Tech)，开源项目有 panda_factor 约 2.8K star、panda_quantflow 约 1K star）
 - **分类**：02 工具与产品 / Agent 接入金融交易
 - **性质**：⚠️ **推广稿**（文末「阅读原文」引流）。「国内首家金融交易垂类 AI 基础设施平台」是厂商的自我表述。
-- **相关**：[WorkBuddy 上线电脑操控](2026-11-27-workbuddy-computer-use-wechat-summary.md)（文中用的本机 Agent 之一） · [awesome-claude-trading 量化自学地图](2026-12-19-awesome-claude-trading-quant-learning-map.md)（先学方法和回测）
+- **相关**：[WorkBuddy 上线电脑操控](2026-11-27-workbuddy-computer-use-wechat-summary.md)（文中用的本机 Agent 之一） · [awesome-claude-trading 量化自学地图](2026-12-19-awesome-claude-trading-quant-learning-map.md)（先学方法和回测） · [openctp ctpcmd](2026-12-19-openctp-ctpcmd-cli-trading.md)（开源 CTP 命令行，无预演闸门）
 
 > 一句话：PandaAI 专业版客户端 12-11 上线「实盘执行接口（CLI）」。打开开关后，复制一段「AI 接入指引」给本机 Agent（豆包工作、WorkBuddy 等能执行命令的都行），Agent 就能经本机回环接口调用客户端，用你已经登录的期货账户（CTP 柜台）查权益持仓、查合约行情、做委托预演。**下单默认只预演（dry-run）**，要你拿着预演编号明确说「提交」才会真的报单。
 
