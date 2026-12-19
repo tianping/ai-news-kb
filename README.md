@@ -34,6 +34,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [Anthropic 开源 Rattle：代码带着证明一起发布、一路验证到 x86 机器码的新编程语言（新智元 + 仓库核对）](02-tools/2026-12-19-anthropic-rattle-verified-programming-language.md) — anthropics/rattle（Apache-2.0，12-17 建仓约 1.6 万 star，Research preview 不维护不收贡献；Sujay Jayakar/Ben Driscoll/Rohan Yadav）：Rust 风格系统语言，contract 提升为 MIR 证明义务，经验证的自举 O3 后端（媲美 LLVM O3）一路证到 x86-64 Linux 可执行文件；目标 debug 构建比 Rust 快 10 倍、增量 <100ms；demo：验证 zlib 约 1.5× libdeflate、验证光追大场景与 Embree 持平（0.9–1.0×，小场景慢 1.2–1.6×，原文「快 10%」挑了最好情况）、AnTT 检查 23 万条 Mathlib 定理与 1.4GB GRH 证明（未同行评审）、形式化 x86 模型 9 分钟启动 Linux 7.0 并跑 Doom；⚠️ 原文「编译通过即零崩溃」说过头：前端被信任、证明止于 x86/Linux 模型、资源耗尽可 abort；Klabnik「80% 一样」属实 (2026-12-19)
 - [Orca 一周体验：Slack 里派活回来一个 PR、协调者带多个 worker 并行、手机接管，以及不足（程序汪 + 核对）](02-tools/2026-12-16-orca-bots-coordinator-workers-review.md) — 同一工具第二篇，偏 Bots 与编排：Slack/Linear/GitHub 派活→自建工作区复现改码跑测提 PR，Needs you 等你拍板，定时/PR 打开/检查失败/webhook 触发，bot 设定记忆就是 SOUL.md/MEMORY.md；协调者拆任务给多个 worker 各跑不同 Agent，单个出错不拖垮；本机/SSH/单 worktree 云 VM，合盖不停；手机推送接管、行级批注只改一处、Design Mode；不足：只是调度层、并行烧额度快、发版快行为会变（官方称 changelog 才是功能清单）、源码构建需 Node 24、远程算力自备、Computer Use 要辅助功能权限；核对：今天 v1.4.312、约 18.86 万 star，原文「1.2 万 open issue」含 PR，实际约 8000 issue＋5900 PR，24 个 bot 模板 (2026-12-16)
 - [从零上手 Orca：多 Agent 并行开发（一任务一 Worktree）+ 专属 Bot 团队（胡瑞奇AI + 核对）](02-tools/2026-12-16-orca-ade-worktree-multi-agent-bots-guide.md) — stablyai/orca（MIT，约 18.8 万 star，v1.4.312，已核对）：一个任务＝独立 Git Worktree＋Agent 会话＋独立终端和内置浏览器，接管本机已登录的 Claude Code/Codex/Antigravity/Cursor CLI/DeepSeek，不另买订阅；三栏界面、Multi-Repo 项目、「使用量·所有代理」额度面板；Chat 与原生 CLI 同屏；内置 Chromium＋Design Mode 把 DOM/样式/截图批注塞回对话；Diff 面板行级 AI Notes 批量返修；Bots 常驻队友，可一键迁移 Hermes/OpenClaw/OpenBot 的 bot（源码确认读 ~/.openclaw），模板库含 PR 评审、Bug 调查、未评审的智能体工作、CI 失败等；orca.yaml 的 setup 脚本、wait-for-setup、sharedDirectories 共享 node_modules、.worktreeinclude 同步 .env；orca CLI、orca serve/SSH 远程、手机端配对；有匿名遥测可关；纯功能导览无对比 (2026-12-16)
 - [macOS 27 终端自带本地大模型命令 fm：免费离线，适合摘要提取，4096 token 上限（极客精研社 + 核对）](02-tools/2026-12-15-macos-27-fm-cli-on-device-llm.md) — WWDC26 Session 334 发布、macOS 27 预装 /usr/bin/fm，调用约 30 亿参数端侧 Foundation Model，无账号无 API Key、断网免费；sudo fm license → fm available → fm respond；子命令 chat（会话存 ~/.fm/sessions/）、schema（约束 JSON 输出）、count-tokens、serve（兼容 OpenAI 的本地接口）；管道用法 cat notes.txt | fm respond -i；上下文仅 4096 token、不适合代码数学推理和常识，实测新手终端问题 5 题全错但摘要打标签准确；更正原文：子命令是 count-tokens 不是 token-count，pcc 私有云模型 macOS 27.0 尚未开放，quota-usage 未见 (2026-12-15)
@@ -409,6 +410,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | Anthropic 开源 Rattle：代码带着证明一起发布、一路验证到 x86 机器码的新编程语言（新智元 + 仓库核对） | 2026-12-19 |
 | 02-tools | macOS 27 终端自带本地大模型命令 fm：免费离线，适合摘要提取，4096 token 上限（极客精研社 + 核对） | 2026-12-15 |
 | 03-industry | Anthropic 称生物学是头号优先：近百人生命科学团队、湿实验室，未来几个月公布一批新成果（智药局 + 核对） | 2026-12-15 |
 | 02-tools | 为什么越来越多 AI 玩家装 Tailscale：把零散设备连成私人局域网和 AI 底座（网罗灯下黑） | 2026-12-14 |
