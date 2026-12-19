@@ -34,6 +34,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [《量化研究手册》：8 模块 31 讲的开源 A 股买方量化工程教程，从 PIT 数据到 Barra 优化、事件驱动撮合和归因风控（QuantML + 仓库核对）](02-tools/2026-12-19-quant-research-handbook-quantml.md) — QuantMLResearch/quant-handbook（MIT，10-27 建仓约 550 star，网页版 quantml.cn/tutorial）：31 讲配 31 个 Python 脚本 + 85 项离线测试（已核）；Polars+DuckDB+Parquet、PIT 财报区分生效日和可用时刻、动态股票池缓冲期；市值平方根 WLS 中性化、Löwdin 对称正交化、Newey-West IC、伪 Alpha 市值审计；Purging+Embargo 交叉验证、LambdaMART 排序、TreeSHAP；Barra CNE5 风险模型 + cvxpy/Clarabel 优化、HRP；事件驱动复式记账回测、涨跌停和价格笼子、平方根冲击；Brinson-Fachler/Carino 归因、PSI 监控、三级熔断；⚠️ 原文没说：所有示例用合成教学数据，「全真撮合」指规则不是真实数据，实盘要自己接数据和柜台 (2026-12-19)
 - [awesome-claude-trading：免费开源的量化交易自学课程 + 13 个「不骗自己」的回测脚本，每页一键交给 Claude（码上快跑 + 仓库核对）](02-tools/2026-12-19-awesome-claude-trading-quant-learning-map.md) — RitOnchain/awesome-claude-trading（12-08 建仓约 4.7K star，代码 MIT、文字 CC BY 4.0，有中文 README）：7 阶段学习地图 + 30 天计划、44 条公开研究策略（想法/为什么/规则/怎么失效/原论文五栏）、13 个共用 qtlib 引擎的回测（下一根 K 线成交防偷看未来、默认 10bps 成本、最后 30% 留出集、--synthetic 随机数据自检：好策略在随机数据上不该亮眼）；每页 Ask Claude / Open in Claude Code 按钮预置提示词，Claude Code 有 /backtest 命令；❌ 原文说「自带数据离线跑」不对，离线只是随机数据，真实数据要联网从 Yahoo 下载，原文还漏了 pip install；⚠️ 作者自认是教学引擎：日线、简单成本、无滑点、Yahoo 数据有幸存者偏差 (2026-12-19)
 - [PandaAI 实盘执行接口 CLI：让本机 AI 助手查期货持仓、做委托预演、确认后报单（AI变革 + 核对）](02-tools/2026-12-19-pandaai-cli-agent-futures-trading.md) — PandaAI 专业版客户端 12-11 上线 CLI（证券时报已核）：本机 Agent（豆包工作/WorkBuddy 等）经 127.0.0.1 调客户端，用你已登录的 CTP 期货账户查权益持仓、查合约行情、做委托预演；下单默认 dry-run，带预演编号明确说「提交」才报单，预演 5 分钟过期，行情过期标 ready=false 拒绝预演，保证金以柜台实查为准；作者用 SimNow 仿真账户（2400 万）测：黄金 AU2702 两手限价成交 808.64、螺纹钢盘后被拦、PandaData SDK 跑豆粕 MA20 信号后只走到 PRECHECKED；配套 Qube 对话投研和 PandaData（SDK/MCP/API）；❌「便宜 2 个点省 400 块」算错，0.02 元/克 × 1000 × 2 = 40 元；⚠️ 标题说「实盘」其实是仿真资金；推广稿；注意提示注入与杠杆风险 (2026-12-19)
 - [Anthropic 开源 Rattle：代码带着证明一起发布、一路验证到 x86 机器码的新编程语言（新智元 + 仓库核对）](02-tools/2026-12-19-anthropic-rattle-verified-programming-language.md) — anthropics/rattle（Apache-2.0，12-17 建仓约 1.6 万 star，Research preview 不维护不收贡献；Sujay Jayakar/Ben Driscoll/Rohan Yadav）：Rust 风格系统语言，contract 提升为 MIR 证明义务，经验证的自举 O3 后端（媲美 LLVM O3）一路证到 x86-64 Linux 可执行文件；目标 debug 构建比 Rust 快 10 倍、增量 <100ms；demo：验证 zlib 约 1.5× libdeflate、验证光追大场景与 Embree 持平（0.9–1.0×，小场景慢 1.2–1.6×，原文「快 10%」挑了最好情况）、AnTT 检查 23 万条 Mathlib 定理与 1.4GB GRH 证明（未同行评审）、形式化 x86 模型 9 分钟启动 Linux 7.0 并跑 Doom；⚠️ 原文「编译通过即零崩溃」说过头：前端被信任、证明止于 x86/Linux 模型、资源耗尽可 abort；Klabnik「80% 一样」属实 (2026-12-19)
@@ -414,6 +415,7 @@
 
 | 分类 | 笔记 | 日期 |
 |------|------|------|
+| 02-tools | 《量化研究手册》：8 模块 31 讲的开源 A 股买方量化工程教程，从 PIT 数据到 Barra 优化、事件驱动撮合和归因风控（QuantML + 仓库核对） | 2026-12-19 |
 | 02-tools | awesome-claude-trading：免费开源的量化交易自学课程 + 13 个「不骗自己」的回测脚本，每页一键交给 Claude（码上快跑 + 仓库核对） | 2026-12-19 |
 | 02-tools | PandaAI 实盘执行接口 CLI：让本机 AI 助手查期货持仓、做委托预演、确认后报单（AI变革 + 核对） | 2026-12-19 |
 | 05-events | 微信截图马赛克疑似静默升级，GPT-6.3 Astra 不再能「猜出」打码文字（APPSO + 核对） | 2026-12-19 |

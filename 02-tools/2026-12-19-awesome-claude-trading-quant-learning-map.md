@@ -6,7 +6,7 @@
 - **URL**：https://mp.weixin.qq.com/s/nfOcaeubTR4JN0qu2p8AIw
 - **项目**：[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)（2026-12-08 建仓；收藏时约 4.7K star、705 fork。许可证：代码 MIT，文字内容 CC BY 4.0。有中文版 README.zh-CN.md 和日文版）
 - **分类**：02 工具与产品 / Claude 学习资源 / 量化
-- **相关**：[PandaAI CLI：让 AI 助手操作期货账户](2026-12-19-pandaai-cli-agent-futures-trading.md)（同日收录，一个讲学方法和回测，一个讲接到柜台执行）
+- **相关**：[PandaAI CLI：让 AI 助手操作期货账户](2026-12-19-pandaai-cli-agent-futures-trading.md)（同日收录，一个讲学方法和回测，一个讲接到柜台执行） · [《量化研究手册》](2026-12-19-quant-research-handbook-quantml.md)（进阶：A 股机构级全链路）
 
 > 一句话：把「什么是夏普比率」到「带着护栏上线」整条路径铺进一个 GitHub 仓库：7 阶段学习地图加 30 天计划，44 条来自公开研究的策略，13 个共用同一个「诚实回测引擎」的 Python 脚本。每页都有「Ask Claude」或「Open in Claude Code」按钮，上下文和提示词已经预置好。没有现成的买卖信号，适合想系统学量化、或想给 Claude 写策略加约束的人。
 
