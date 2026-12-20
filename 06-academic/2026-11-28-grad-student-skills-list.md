@@ -26,7 +26,7 @@
 
 | # | 仓库 | ★（实查） | 是什么 |
 |---|---|---|---|
-| 1 | [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer) | 6.6k | 去「AI 味」：面向论文和基金申请（NSF/NIH），修剪通用 AI 表达、贴近作者风格并附证据。原文称「Nature 发布推荐」，未核到出处 |
+| 1 | [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer) | 6.6k | 去「AI 味」：面向论文和基金申请（NSF/NIH），修剪通用 AI 表达、贴近作者风格并附证据。Nature 2026-07-07 新闻报道（12-20 已核，见[专题笔记](2026-12-20-academic-humanizer-nature-news.md)），属于新闻报道而不是「推荐」 |
 | 2 | [hanlulong/econ-writing-skill](https://github.com/hanlulong/econ-writing-skill) | 756，MIT | 经济学写作：综合 50+ 位导师建议（称含诺奖、克拉克奖得主）；两个配置——econ-paper-review-skill 像期刊审稿人出评审报告和修订计划，econ-slides-skill 把论文转成 LaTeX Beamer 演讲加限时讲稿 |
 | 3 | [ZehChou/cn-economics-thesis-workflow-skill](https://github.com/ZehChou/cn-economics-thesis-workflow-skill) | 102 | 中文经管类本科/硕士实证论文分阶段教练：选题到成文，含基准回归、稳健性、机制、异质性分析 |
 
