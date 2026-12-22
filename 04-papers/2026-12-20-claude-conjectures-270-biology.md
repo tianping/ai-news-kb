@@ -7,6 +7,7 @@
   - 开放目录（270 条全文、证据、申请资助表单）：https://conjectures.claude.com/genome-gazing
   - 预印本（4 条初步验证的实验证据 + 方法）：https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1
   - 媒体报道：Nature https://www.nature.com/articles/d41586-026-04156-y ；BBC https://www.bbc.com/news/articles/cq8e00j065nro
+- **后续争议（2026-12-22 收录）**：[Claude 猜想引发剽窃质疑，生物学家公开停用 Claude](../05-events/2026-12-22-claude-conjectures-plagiarism-backlash-biologists.md) — MITTR 披露筛选漏斗为 230 万→6 万→690→270，并载有多位生物学家的剽窃指控与 Anthropic 的否认
 - 收录日期：2026-12-20
 
 ## 一句话
