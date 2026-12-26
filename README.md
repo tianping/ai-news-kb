@@ -39,6 +39,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [Cinema DNA 九宫格分镜 Skill：先写五行，再拍九镜；原文讲的是旧版 v3.0（AIGC素材宝库 + 仓库核对）](02-tools/2026-12-25-cinema-dna-nine-shot-storyboard-skill.md) — 五行压缩、三幕九拍、连续性圣经只锁 4–6 个特征、分批出图按镜返工；核对：官方现为 v3.2.3，已取消「每镜变化四项」和 82 分门槛；仓库无许可证，商用需联系作者 (2026-12-25)
 - [GPT-6.3 Astra 操控 Blender 实测：一张白底图做出香水模型和 15 秒产品动画（零属的设计小屋）](02-tools/2026-12-25-gpt63-astra-blender-perfume-product-animation.md) — 约 23 分钟建模（29 个可编辑零件）、约 20 分钟出动画；附两段提示词、产品动画标准流程和工程拆解；背面与尺寸靠推定、材质要自己调；更正：Persistent 模式是持续迭代、更费额度，不是更快 (2026-12-25)
 - [Explainer Video：让 Codex / Claude Code 用纯代码做 1080p 科普视频，133 款模板（王二AI + 仓库源码核对）](02-tools/2026-12-25-explainer-video-code-skill.md) — doorlessai/explainer-video（MIT，6,500★）：声音驱动画面，Three.js/Canvas 逐帧渲染，自动检查文字越界与重叠；edge-tts 需联网，非 macOS 连不上会输出静音；建议直接 clone 而非从 skills.sh 搜装；未实际渲染 (2026-12-25)
 - [GitHub 金融 + AI 仓库十选：11 月初周涨星榜，附 12-25 现状核对（码农知道的事 + GitHub API 核对）](02-tools/2026-12-25-github-finance-ai-top10-repos.md) — 十个仓库全部存在：Kronos、TradingAgents、day-trader-skill、last30days-skill、tick-stock-panel、Vibe-Trading、trader-skill、freqtrade、daily_stock_analysis、QuantDinger，附现星数、最近提交、许可证和按用途挑选建议；⚠️ 两个 trader Skill 只有一次提交、发布后没更新，Kronos 自 2026-04 无新提交，TradingAgents 的「多角色辩论」介绍已过时；TradingAgents 总星经网页存档核实，其余周增星数和排名口径无法核实 (2026-12-25)
