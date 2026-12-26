@@ -39,6 +39,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [AI 3D 怎么分工：GPT-6.3 Astra 搭场景，Tripo H3.5 做精细模型（AI产品阿颖 + 官方文档核对）](02-tools/2026-12-25-gpt63-astra-plus-tripo-h35-garden.md) — 宋式园林案例烧近 23 亿 Token 后改为分工：规则物体用代码建，假山雕花人物交给 3D 生成模型；看素模别看贴图；补充原文未提的价格、500 万面上限和免费版限制；偏推广 (2026-12-25)
 - [Cinema DNA 九宫格分镜 Skill：先写五行，再拍九镜；原文讲的是旧版 v3.0（AIGC素材宝库 + 仓库核对）](02-tools/2026-12-25-cinema-dna-nine-shot-storyboard-skill.md) — 五行压缩、三幕九拍、连续性圣经只锁 4–6 个特征、分批出图按镜返工；核对：官方现为 v3.2.3，已取消「每镜变化四项」和 82 分门槛；仓库无许可证，商用需联系作者 (2026-12-25)
 - [GPT-6.3 Astra 操控 Blender 实测：一张白底图做出香水模型和 15 秒产品动画（零属的设计小屋）](02-tools/2026-12-25-gpt63-astra-blender-perfume-product-animation.md) — 约 23 分钟建模（29 个可编辑零件）、约 20 分钟出动画；附两段提示词、产品动画标准流程和工程拆解；背面与尺寸靠推定、材质要自己调；更正：Persistent 模式是持续迭代、更费额度，不是更快 (2026-12-25)
 - [Explainer Video：让 Codex / Claude Code 用纯代码做 1080p 科普视频，133 款模板（王二AI + 仓库源码核对）](02-tools/2026-12-25-explainer-video-code-skill.md) — doorlessai/explainer-video（MIT，6,500★）：声音驱动画面，Three.js/Canvas 逐帧渲染，自动检查文字越界与重叠；edge-tts 需联网，非 macOS 连不上会输出静音；建议直接 clone 而非从 skills.sh 搜装；未实际渲染 (2026-12-25)
