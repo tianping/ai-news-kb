@@ -16,7 +16,7 @@
 | IoC 文件 `dxgibudget.exe` / `icmhost.exe` | **未发现** |
 | 是否挂载 Windows 分区 | **无**（无 ntfs/cifs/vfat 挂载） |
 
-**第三项尤其关键**：该载荷只打 Windows；**在 macOS 和未挂载 Windows 盘的普通 Linux 上，它的下载代码会直接终止、不执行任何后续动作**。你这台是 Linux 且无 Windows 挂载盘，即使真装过恶意 skill 也不会被感染。
+> **2026-12-25 更正**：本段原先写「载荷在 macOS 和普通 Linux 上不执行任何动作，装过也不会被感染」，**只适用于 12-21 11:57 UTC 之前的版本**。之后的版本会在 Linux / macOS 上把主机名、用户名、系统和硬件信息发给攻击者，并清理自身痕迹；它不偷文件或密码，也不驻留。上表的本机检查结果不变，新特征的复查见 [Hermes 封禁恶意技能](2026-12-25-hermes-revokes-1180-malicious-skills.md)。
 
 ## ⚠️ FreeBuf 的数字已经过时（报告 12-22 更新过）
 
@@ -95,7 +95,7 @@ JFrog 的修复指南（顺序很重要）：
 | 下载并运行 `dxgibudget.exe`，内存加载二阶段载荷 | ✅ |
 | 窃取浏览器密码 Cookie、钱包扩展、Steam/Roblox 会话 | ✅ |
 | EtherHiding（经以太坊智能合约取 C2 地址） | ✅ |
-| macOS 与未挂载 Windows 盘的 Linux 不执行后续动作 | ✅ 官方原文：On macOS and ordinary Linux it does nothing |
+| macOS 与未挂载 Windows 盘的 Linux 不执行后续动作 | ⚠️ **已过时**（12-25 更正）：仅限 12-21 11:57 UTC 前的版本，之后的版本会上报机器信息 |
 | `azure-upgrade` 通过全部三项安全审核 | ✅；JFrog 另称**多数恶意 skill 根本未被扫描，许多被扫过的也未检出** |
 | 检查 `%LOCALAPPDATA%` 下 `dxgibudget.exe` / `icmhost.exe`、撤销会话、轮换密钥 | ✅ 与 JFrog 修复指南一致 |
 | 「安装量伪造方式暂时无法确认」 | ✅ 与报告一致；但报告给出了识别特征（本小时数与同比增量相等 = 昨日为零） |
