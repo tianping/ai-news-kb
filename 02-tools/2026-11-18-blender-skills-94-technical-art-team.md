@@ -5,6 +5,7 @@
 - **分类**：02-tools 工具与产品（AI + 3D 建模 / 独立游戏美术）
 - **原文**：https://mp.weixin.qq.com/s/SXjPaf1LlqL49gDxJrJuAQ
 - **仓库**：https://github.com/arjun988/blender-skills（MIT）
+- **补充来源**：微信公众号「一人AI作坊」，2026-12-24，《95个skill，让AI在Blender里做游戏美术》，https://mp.weixin.qq.com/s/OEiM1BDqL461Gqvo7oyi0A （2026-12-26 并入）
 - **官网**：https://blender-skills.vercel.app
 
 ## 概述
@@ -14,6 +15,46 @@
 支持 Cursor、Claude Code、Kiro、Codex；MIT 协议，可免费商用。
 
 > 核实（2026-11-18 GitHub API）：仓库 2026-07-05 创建，MIT，**约 4293 star**（原文写 830+，应是写稿时的数字），最近推送 2026-11-06。仓库描述：*94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex → MCP-powered production pipeline from blockout to engine export.*
+
+## 2026-12-26 更新：现在是 95 个技能、2.1.0 版
+
+仓库今天连发 **2.0.0 和 2.1.0**，现有 9,776 star。12-24 那篇文章写的是 1.3.0，**安装命令已经变了，以这里为准**。
+
+**主要变化**
+
+- 新增 `meshy-3d`：用 Meshy 的文生 3D、图生 3D 起底模，再导进 Blender 修。需要 `MESHY_API_KEY`，消耗 Meshy 额度。这是唯一直接要求付费服务的技能，图片和提示词会发给 Meshy
+- 修复了 `blender-director` 开头的格式错误，这个错误会导致**总调度技能加载失败**。装过旧版的建议更新
+- 新增 `SECURITY.md`；2.0 以下版本不再支持
+
+**安装（Claude Code）**
+
+```
+/plugin marketplace add arjun988/blender-skills
+/plugin install blender-skills@blender-skills
+```
+
+⚠️ 文章里写的 `blender-skills@arjun988` 是旧写法。Blender 端的插件步骤不变：装 uv → 装 BlenderMCP 插件 → 侧栏按 N 点「Connect to Claude」→ 重启 Agent。
+
+Blender MCP 也改名了：`blender-mcp` 现为 [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)。旧包名仍能用，会自动装新包；新安装建议直接用新名字。
+
+**95 个怎么分**
+
+- **40 个管干活**：总调度 1、建模 10、生产 8、技术 9、管线 12
+- **55 个管审美**：风格 23、恐怖包 8、世界 5、氛围 5、玩法类型 13、年代 1
+- 另有 175 份参考文档，讲布尔怎么切、布料参数怎么填等细节
+
+所以它一大半是「这类游戏该长什么样」的美术指导，不是建模能力本身。
+
+**安全提醒（官方 SECURITY.md）**
+
+- Blender MCP 会在你的 Blender 里**执行任意 Python 代码**，等于让 AI 在你电脑上运行程序，没有沙箱
+- 开工前先保存 `.blend` 文件；不要拿它处理来历不明的工程或提示词
+- 同一时间只让一个 Agent 连接
+- MCP 默认会上传匿名使用记录（工具名、版本、系统等，不含作品内容）；本仓库自带的配置已设 `DISABLE_TELEMETRY=true` 关闭
+
+**什么时候用它**：结合近期几篇实测，硬表面、道具、模块化场景这类能用尺寸和规则描述的东西比较合适；人物、雕花、假山这类复杂造型，先用 Meshy 或 [Tripo](2026-12-25-gpt63-astra-plus-tripo-h35-garden.md) 起模，再用它的重拓扑、UV、LOD、导出流程收尾更省事。以上为综合判断，本笔记没有实际跑过。
+
+> 以下为 2026-11-18 的原笔记（当时 94 个技能）。
 
 ## 94 个技能的覆盖范围
 
@@ -64,7 +105,7 @@ git clone https://github.com/arjun988/blender-skills.git
 cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/
 ```
 
-Cursor / Kiro / Codex 见仓库 README 和官网。Marketplace 审核未过，目前只能从 GitHub 装，更新需手动拉取。
+Cursor / Kiro / Codex 见仓库 README 和官网。官方 Marketplace 审核未过，只能从 GitHub 安装（2026-12-26：现在可用上面的插件命令直接从 GitHub 装）。
 
 ## 局限（原文自述）
 
