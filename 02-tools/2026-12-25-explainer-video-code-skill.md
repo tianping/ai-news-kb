@@ -4,6 +4,7 @@
 - **来源**：微信公众号「王二AI」（沉默王二），2026-12-18
 - **原标题**：装上这个插件，Codex 不用视频模型也能拍出 1080p 科普大片。
 - **URL**：https://mp.weixin.qq.com/s/fSLB5yg_WBfiiu3jGZlQMw
+- **补充来源**：微信公众号「要佳软」，2026-12-16，《Explainer Video：用纯代码复刻 100+ 病毒级 YouTube 风格的讲解视频引擎》，https://mp.weixin.qq.com/s/cksa8g-Oc7f7Y6FN3uWFPw （2026-12-26 并入）
 - **仓库**：https://github.com/doorlessai/explainer-video （MIT）· [在线预览全部模板](https://doorlessai.github.io/explainer-video/)
 - **标签**：#code2video #AgentSkill #Codex #ClaudeCode #Three.js #科普视频
 - **相关**：[NVIDIA nano-code2video](2026-12-24-nvidia-nanolize-nano-code2video-skill.md) · [火柴人导演](2026-09-13-stickman-video-director.md)（package.json 署名作者相同）· [HyperFrames](2026-10-14-hyperframes-html-to-video-render-engine.md)
@@ -47,6 +48,36 @@ ln -s "$PWD/skills/explainer-video" ~/.claude/skills/explainer-video   # Codex �
 用 explainer-video 的 wealth-scale-skyscraper 风格做一条 25 秒 16:9 的视频，
 用实际高度对比 100 万和 10 亿美元，要旁白、字幕和音效，输出 1080p MP4。
 ```
+
+## 一行命令：把 GitHub 仓库变成宣传片（2026-12-26 补充）
+
+```bash
+npx github:doorlessai/explainer-video vercel/ai
+npx github:doorlessai/explainer-video anthropics/claude-code --style skyline --aspect both --voice
+```
+
+- 自动读取仓库简介、Star 数等信息，套模板输出 1080p MP4。这种模式只有三种风格：`macbook`（默认）、`skyline`、`cli`
+- `--aspect both` 同时出横屏和竖屏，`--voice` 加配音和字幕
+- ⚠️ **`github:` 前缀不能省**。工具自己的帮助信息写的是 `npx explainer-video ...`，但 npm 上的 `explainer-video` 是**另一个作者（akshaydev17）的无关项目**，照抄会下载到别人的包
+
+## 使用细节（2026-12-26 补充）
+
+- **中文配音**：预设云希（`zh`）和晓晓（`zh-female`）
+- **节奏**：SKILL.md 要求前 3.5 秒抛出钩子，之后每 3.5～5 秒换一次画面焦点或构图
+- **质检有盲区**：只检查用 `st.drawText`、`st.drawParagraph`、`st.drawChip` 画的文字。Agent 如果自己写绘字代码，质检通过也不代表没问题，成片仍要自己看一遍
+
+## 和 givemotion 怎么选（2026-12-26 补充）
+
+| | Explainer Video | [givemotion](https://github.com/givemotion/givemotion) |
+|---|---|---|
+| 定位 | 现成的风格模板库 | 轻量的代码视频引擎 |
+| 技术 | Three.js、WebGL、Canvas | HTML、CSS、JavaScript |
+| 适合 | 想快速做出某种科普频道的感觉 | 定制品牌动效，反复精细修改 |
+| 现状（12-26） | 6,669 Star，MIT | 620 Star，MIT |
+
+**耗时参考**：givemotion 公布了实测，由 Agent 从零做一条 12 秒视频，多数要 10～17 分钟，three.js 的 3D 讲解用了 45 分钟（主要是用 CPU 跑 WebGL）。Explainer Video 没有公布耗时，但它也以 3D 为主，没有显卡时要有类似的心理准备。
+
+同类项目（均已确认存在）：[stickman-video-director](https://github.com/doorlessai/stickman-video-director)（同一团队，1.4 万 Star）· [anything2explainer](https://github.com/Vincentwei1021/anything2explainer)（4,304 Star，许可证非标准，商用前先看）· [vox-explainer-skill](https://github.com/CK42BB/vox-explainer-skill) · [manim-skill](https://github.com/Yusuke710/manim-skill)
 
 ## 数据核实（2026-12-25）
 
