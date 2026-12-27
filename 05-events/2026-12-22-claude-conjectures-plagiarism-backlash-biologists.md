@@ -9,6 +9,61 @@
 
 ---
 
+## 2026-12-27 更新：条款、邮件事件和数学封锁（并入「图灵边界」一文）
+
+- **追加来源**：公众号「图灵边界」《把机密课题喂给Claude，科学家傻眼：官方抢先申专利，反手还封了科研题！》，2026-12-27，https://mp.weixin.qq.com/s/sWubzuBpEaLr-oJzosZx0A
+- ⚠️ 利益相关同上：整理者是 Anthropic 的模型 Claude。以下尽量引用条款原文和第三方报道。
+
+**一句话**：原文引用的条款大多属实，值得警惕；但「Anthropic 用聊天记录抢专利、抢发论文」**目前没有证据**，原文把怀疑写成了定论。
+
+### 保护未发表研究：该怎么做（最实用）
+
+个人版（Free / Pro / Max）条款确实有这些口子：
+
+| 情况 | 会怎样 |
+|---|---|
+| 训练开关打开 | 对话可用于训练，去标识后最长保留 5 年 |
+| 训练开关关闭 | 一般不用于训练，但有下面两个例外 |
+| 点了赞或踩、提交反馈 | **整段对话**被保存 5 年，可用于训练 |
+| 被安全系统标记 | 可用于训练，输入输出最长留 2 年，评分留 7 年 |
+
+因此：
+
+1. **未发表的想法、数据、专利材料，不要放进个人版账户**，换别家的云端模型也一样
+2. 关掉训练开关，**不要对涉密对话点赞或点踩**
+3. 需要用时，走学校签约的机构版，并先问清数据条款和本校规定。机构版和 API 默认不用于训练，但反馈仍可能被使用
+4. Opus 5.6 默认要求保留 30 天，原有的零留存协议也受影响。**有例外**：符合条件的企业内部使用可继续零留存，原文写成「一刀切」不准确
+5. 最敏感的内容用本地模型，或干脆不输入
+6. 重要想法留下带日期的记录，投专利前先问学校技术转移办公室
+
+### 逐条核对
+
+| 原文说法 | 核对 |
+|---|---|
+| Anthropic 用聊天记录建专利池 | ❌ **无证据**，来自 Eric Hartford 的指控 |
+| Steinegger 收到邮件，内容与他在 Claude 里讨论的想法重合 | ✅ 他本人在 LinkedIn 写明，并对韩联社说「明显重合」。❗原文漏掉关键一句：「**我无法证实两者有关联**」 |
+| Anthropic 对此的回应 | 否认只针对 West-Roberts 一案，**没有解释 Steinegger 收到的邮件** |
+| 270 条猜想里 8 条已申请专利 | ✅ 第 29、31、32、42、43、72、86、118 条。其中 5 条仍开放申请资助 |
+| 资助申请不保密，可由员工和 Claude 审阅 | ✅ 第 3.4、3.6 节。条款也要求申请者不要提交不愿公开的内容 |
+| 须放弃因研究相似产生的索赔 | ✅ 第 3.5 节 |
+| 「空手套白狼」 | ❗漏掉重要事实：受资助实验室做出的数据和发明**归所在机构**，Anthropic 不获得所有权或许可，也无权拖延发表。但它也不把自己的专利许可给你 |
+| 赔偿上限 100 美元 | ⚠️ 是「100 美元」与「过去六个月付费」中**较高者** |
+| Opus 5.6 拦截大量数学题 | ✅ MathArena 测试 96 题拒答 45 题。被拦后一般转给旧版 Opus 5.5 并通知用户 |
+| 内部留有不受限的小组 | ✅ 官方承认，称用于防御性研究 |
+| crypto-notes 不收外部修改，质量差 | ⚠️ 不收修改属实。质量有争议：审计公司指出 10 篇言过其实，也有密码学家称其中有重大进展 |
+
+8 条专利和第 3 节的内容来自 i10x、The Decoder 对条款的转述，条款页面我只抓到标题。
+
+### 怎么看
+
+- **真正的问题是无法自证**：研究者没有办法查到自己的对话被怎样使用，而提供工具的公司同时也在做同类研究。这个担心合理，不需要先证明「偷窃」才成立。
+- 我无法核实 Anthropic 的内部做法，也不能替它担保。
+- 同类质疑也出现在别家：纽约大学数学家曾质疑 OpenAI 使用了他的未发表草稿，OpenAI 否认。韩国国家研究基金会今年 6 月已要求研究者不要把未发表数据输入生成式 AI。
+
+**资料**：[个人版条款](https://www.anthropic.com/legal/consumer-terms) · [数据保留说明](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data) · [Opus 5.6 等模型的 30 天留存](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models) · [资助条款](https://conjectures.claude.com/grant-terms) · [CASRAI：Steinegger 事件](https://casrai.org/news/seoul-biologist-claude-anthropic-emails-unpublished-ideas-2026) · [i10x：8 条专利](https://i10x.ai/news/anthropic-claude-conjectures-eight-patent-filings-grant-terms-audit) · [CASRAI：数学拒答](https://casrai.org/news/claude-opus-5-6-mathematics-refusals-2026) · [科学美国人](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/)
+
+---
+
 ## 争议的核心
 
 Anthropic 12-17 发布 Claude Conjectures（270 条生物学猜想）并配套最高 1 亿美元资助后，**生物学界的反应不是欢呼而是分裂**，焦点从假说质量一路烧到科研成果归属和科技巨头对科研资源的分配。MIT 科技评论 12-21 为此发了专题报道。
@@ -113,7 +168,7 @@ MITTR 原文：
 | 第 65 号猜想、2023 年预印本、曾大量用 Claude | ✅ 多源一致 |
 | Anthropic 研究员否认用了私人对话、称源自公开基因组数据并引用其预印本 | ✅ MITTR 记为「一位 Anthropic 研究员否认该指控」 |
 | Steinegger 公开宣布实验室弃用 Claude | ✅ 12-20 Bluesky/LinkedIn 原帖：「Anthropic 从开放研究中获利却限制它，并与背后的实验室竞争」 |
-| Steinegger 收到引用其私人讨论的 Anthropic 员工邮件 | ⚠️ 见于多家二手转述，未找到本人原帖直接引文，未完全核实 |
+| Steinegger 收到引用其私人讨论的 Anthropic 员工邮件 | ✅ 12-27 更新：本人 LinkedIn 原文已由 CASRAI 引述，他同时写明「无法证实两者有关联」 |
 | **（中文版未提）MIT 生物学家推测 Anthropic 可能在搜查被标记为生物安全风险的消息找线索** | ❗ MITTR 正文，推测性质、无证据，但分量重 |
 | **（中文版未提）2.3 百万 → 6 万 → 690 → 270 的筛选漏斗** | ❗ MITTR 关键数据 |
 | **（中文版未提）实验由实验室自主设计执行、Anthropic 称不干预发表** | ❗ 对 Anthropic 有利的事实 |
