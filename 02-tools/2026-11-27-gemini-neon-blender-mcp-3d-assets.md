@@ -8,7 +8,7 @@
 - **状态（2026-11-27 用 GitHub API 和 PyPI 核对）**：原名 `ahujasid/blender-mcp`，现已改名 `mcp-for-blender`；MIT，约 3.6 万 star，最近 push 2026-11-26；PyPI 包 `mcp-for-blender` 2.3.3 指向该仓库，是官方包（旧包名 `blender-mcp` 停在 2.0.0）
 - **⚠️ 许可证已变（2026-11-30 核对）**：2026-11-29 的提交（feat: generate images and videos from Blender blockouts）把 LICENSE 从 MIT 换成了 **GPL-3.0**；当前约 3.65 万 star、3.4K fork。11-29 之前拉的代码仍按 MIT，之后的版本按 GPL-3.0（自用无碍，改了再分发要开源）
 - **追加来源**：公众号「晓白AI纪元」2026-11-27，https://mp.weixin.qq.com/s/tcvVe22XUCsZhEKcoUFeyQ （工具本身的完整介绍，见文末「补充」一节；该文写 MIT，已过时）
-- **相关**：[Blender 四个 AI 插件](2026-10-23-blender-ai-plugins-loopcut-video-to-blender-skills.md)、[程序员视角的 Blender 与 Agent 自动化](2026-10-23-blender-for-programmers-agent-automation.md)、[StableGen](2026-11-27-stablegen-blender-ai-mesh-texture-rig.md)、[Blueprint](2026-11-26-blueprint-claude-code-sketch-to-blender-house.md)、[blender-skills](2026-11-18-blender-skills-94-technical-art-team.md)
+- **相关**：[Blender 官方 MCP（与本文的社区版不是同一个）](2026-12-27-blender-lab-official-mcp-server.md)、[Blender 四个 AI 插件](2026-10-23-blender-ai-plugins-loopcut-video-to-blender-skills.md)、[程序员视角的 Blender 与 Agent 自动化](2026-10-23-blender-for-programmers-agent-automation.md)、[StableGen](2026-11-27-stablegen-blender-ai-mesh-texture-rig.md)、[Blueprint](2026-11-26-blueprint-claude-code-sketch-to-blender-house.md)、[blender-skills](2026-11-18-blender-skills-94-technical-art-team.md)
 
 > 实操教程，作者用这套流程在 Blender 5.3 里做出一座「星云双旋未来大厦」滨海建筑，全程对话，没有手动拖顶点和连材质节点。
 
