@@ -27,7 +27,7 @@
 ### 出一张图
 
 **1. visual-explainer-skill** — [ericblue/visual-explainer-skill](https://github.com/ericblue/visual-explainer-skill)（115 星，MIT）
-把文字变成信息图、白板草图、思维导图。画面由 OpenAI 或 Gemini 的生图模型生成，所以每张都要调用模型。原文提醒别放中文小字，它的示例图里小字确实糊了。
+把文字变成信息图、白板草图、思维导图。画面由 OpenAI 或 Gemini 的生图模型生成，所以每张都要调用模型。原文提醒别放中文小字。
 
 **2. anatomy** — [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)（33,209 星，MIT）
 把概念做成能互动的等距机器，例如把限流算法「令牌桶」画成按速率发糖的机器。输出 SVG、WebGL 或 3D，不需要 API Key。原文说很慢，需求要讲清楚。
