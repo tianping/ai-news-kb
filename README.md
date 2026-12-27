@@ -744,7 +744,7 @@
 - **角度不同各有价值**：各自保留，互相引用
 - **内容冲突**：标注冲突，留给用户判断
 
-- [handraw-style：261 种手绘风格 Skill，看图选编号即出图](02-tools/2026-09-13-handraw-style-261-sketch-styles.md) — 开源日记推荐：261 种编号化手绘风格，编号管画风主题管内容，双语 Prompt，参考图限线条/笔触/材质/配色防跑偏；1000+ Star (2026-09-13)
+- [handraw-style：给 AI 生图装个画风库，396 种画风按编号选（开源日记 + NotezHub + 仓库核对）](02-tools/2026-09-13-handraw-style-261-sketch-styles.md) — yang0/handraw-style（MIT+署名，9,043 星）：396 种画风、194 种排版图型、36 种主题色全部编号，组合后得到中英双语提示词；固定色号和风格号可让账号配图更统一；不含生图模型；基于它做产品须显示作者和仓库链接；分享到网站需手动确认；12-26 并入 NotezHub 一文并核对仓库，未实际出图 (2026-09-13，12-26 更新)
 
 - [stickman-video-director：Codex Skill 跑通火柴人动画，800万播放/18W粉](02-tools/2026-09-13-stickman-video-director.md) — 文案→导演提案→6条Gemini Omni Flash提示词→逐条渲染10s拼接；无API key/MCP依赖，clone即用；三画幅+黑白高饱和强调色；帧级音频对齐/多语言配音可后期加强 (2026-09-13)
 
