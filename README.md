@@ -39,6 +39,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [teardown：让 Agent 把机器做成能拆开看的 3D 网页，附行星齿轮实例（缓程记 + 仓库核对）](02-tools/2026-12-26-teardown-3d-machine-simulator-skill.md) — elvarofficial/teardown（MIT，5,495 星）：生成断网可用的单个 HTML，机器边转边拆、仪表读数实时联动，可录 60 fps 视频；原文用 Codex 做出行星齿轮，附完整提示词；关键经验是另用纸笔验算，因为动画和读数共用一套公式，错了会一起错；附与 Cutaway 的区别；未实测 (2026-12-26)
 - [11 个科普动画 Skill 怎么选：先看画面是模型画的还是代码画的（凡哥AI商业实战 + 仓库逐个核对）](02-tools/2026-12-26-science-animation-skills-11-picks.md) — 按出图、引擎模板、代码画帧、批量、模型画帧分类，补齐原文没给的 11 个仓库链接和星数；模型画的每改一次可能再花钱，代码画的重渲染无生成费；vox 60 秒约 3–8 美元；higgsfield-video-explainer 已改用 higgsfield-faceless-video；AI-Animation-Skill 产出网页而非视频；均未实测 (2026-12-26)
 - [BB-Video：让 Agent 用代码画讲解视频和宣传片，风格已从 30 种增至 49 种（皮咻喵 AI 知识库 + 仓库核对）](02-tools/2026-12-26-bb-video-code-animation-skill.md) — BubbleBrainBB/BB-Video（MIT，338 星）：HTML/SVG/Canvas 逐帧绘制，讲解视频和产品宣传片都能做，支持横竖屏；含水墨、皮影、青绿山水等中文题材风格；先列事实清单和分镜再渲染；旁白会发给微软语音服务，勿写机密；附按内容选风格的对照和提示词；未实际渲染 (2026-12-26)
 - [Cinetic Studio：让 Codex / Claude Code 用代码做产品宣传片，改一个词就换整套配色（小G开源 + 本机实测）](02-tools/2026-12-26-cinetic-studio-motion-design-skill.md) — Leonxlnx/cinetic（MIT，1.4 万星，12-26 刚发 3.1）：Agent 写脚本、分镜、动画、配乐并交付源码；本机跑通官方示例，单帧 1.6 秒、5 秒 1080p60 视频约 41 秒、无需 GPU；导出要下载整个仓库；音乐授权另查，旧版 v2 涉及 Remotion 许可 (2026-12-26)
@@ -449,6 +450,7 @@
 | 分类 | 笔记 | 日期 |
 |------|------|------|
 | 01-models | OpenAI 给 ChatGPT 和 Codex 加上声音生成：音效、环境音、器乐、合成语音（凤凰网科技 + 官方文档核对） | 2026-12-23 |
+| 02-tools | teardown：让 Agent 把机器做成能拆开看的 3D 网页，附行星齿轮实例（缓程记 + 仓库核对） | 2026-12-26 |
 | 02-tools | 11 个科普动画 Skill 怎么选：先看画面是模型画的还是代码画的（凡哥AI商业实战 + 仓库逐个核对） | 2026-12-26 |
 | 02-tools | BB-Video：让 Agent 用代码画讲解视频和宣传片，风格已从 30 种增至 49 种（皮咻喵 AI 知识库 + 仓库核对） | 2026-12-26 |
 | 02-tools | GitHub 金融 + AI 仓库十选：11 月初周涨星榜，附 12-25 现状核对（码农知道的事 + GitHub API 核对） | 2026-12-25 |
