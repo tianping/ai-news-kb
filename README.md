@@ -39,6 +39,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [Blender Agent Skills（EL4CTEO）：28 个技能带新手从建模走到渲染，原文版本已过时（AI傻瓜学堂 + 仓库核对）](02-tools/2026-12-28-el4cteo-blender-agent-skills-beginner.md) — EL4CTEO/blender-skills（MIT，约 8 千星，v2.1.3）：28 个技能加 45 个后台工具，可不装 MCP 直接后台运行；❗与 arjun988 的 95 技能版同名但不是一个项目；原文讲 1.3.4，三个技能已合并、新增三个；附安装命令、新手提示词；未实测 (2026-12-28)
 - [城市 3D 沙盘 Skill：一句话生成可交互街区，但很多楼是编的（工业可视化 + 源码检查与实测）](02-tools/2026-12-28-city-diorama-3d-sandbox-skill.md) — 说出地名生成带昼夜天气和车流的 Three.js 沙盘；❗实测杭州断桥 854 栋中 717 栋（84%）为程序随机补建，真实建筑高度也多为估算；原文推荐的 terratwin-skill 是 lw76p/city-diorama-3d-twin 的副本；适合宣传演示，不适合工程；附过滤虚构建筑的提示词 (2026-12-28)
 - [VoiceStudio：在自己电脑上做声音克隆、配音和转写，但默认模型不能商用（GitHub宝典 + 仓库核对）](02-tools/2026-12-27-voicestudio-local-voice-cloning.md) — debpalash/VoiceStudio（AGPL-3.0，13.7 万星）：本地声音克隆、音色设计、视频配音、转写、有声书，免账号；❗默认 OmniVoice 权重为 CC-BY-NC，自媒体变现前要换模型，Pro 版也不含模型商用授权；支持中文方言和拼音纠音，跨语言会带口音；约需 10 GB 磁盘；附各系统安装命令、首次使用步骤和防诈骗提醒；12-28 并入第二篇教程；未实测 (2026-12-27)
 - [Blender 和 Three.js 怎么选：三条路线、三个坑，附本库 3D 笔记导航（老刘的笔记本 + 核对）](02-tools/2026-12-27-blender-threejs-three-routes-guide.md) — 视频选 AI + Blender，原理演示选 AI 直写 Three.js，精致加互动选两者结合；❗更正原文安装命令，应为 claude mcp add blender uvx mcp-for-blender；附模型上网页的压缩步骤、面数误区，以及库内 12 篇 3D 笔记分类导航；案例数字多无来源 (2026-12-27)
@@ -458,6 +459,7 @@
 | 分类 | 笔记 | 日期 |
 |------|------|------|
 | 01-models | OpenAI 给 ChatGPT 和 Codex 加上声音生成：音效、环境音、器乐、合成语音（凤凰网科技 + 官方文档核对） | 2026-12-23 |
+| 02-tools | Blender Agent Skills（EL4CTEO）：28 个技能带新手从建模走到渲染，原文版本已过时（AI傻瓜学堂 + 仓库核对） | 2026-12-28 |
 | 02-tools | 城市 3D 沙盘 Skill：一句话生成可交互街区，但很多楼是编的（工业可视化 + 源码检查与实测） | 2026-12-28 |
 | 02-tools | VoiceStudio：在自己电脑上做声音克隆、配音和转写，但默认模型不能商用（GitHub宝典 + 仓库核对） | 2026-12-27 |
 | 02-tools | Blender 和 Three.js 怎么选：三条路线、三个坑，附本库 3D 笔记导航（老刘的笔记本 + 核对） | 2026-12-27 |

@@ -51,7 +51,7 @@
 
 ## 4. Blender Skills：22 个专业 3D 流程 Agent 技能
 
-- GitHub：https://github.com/EL4CTEO/blender-skills
+- GitHub：https://github.com/EL4CTEO/blender-skills （2026-12-28：已到 2.1.3、28 个技能，见[单独笔记](2026-12-28-el4cteo-blender-agent-skills-beginner.md)）
 - 面向 Claude Code、Codex、Gemini CLI、GitHub Copilot、Cursor，针对 **Blender 5.2 LTS+**
 - 解决的问题：普通 AI 写 bpy 常出错（API 版本、最佳实践、游戏资产规范不对）。每个技能有 SKILL.md 说明和可执行脚本，Agent 加载后按正确步骤操作
 - 两种执行方式：通过 Blender MCP Server 控制当前打开的 Blender，或在没有 MCP 时后台 headless 运行。所有脚本都在真实 Blender 里测过（50 个 headless 测试）

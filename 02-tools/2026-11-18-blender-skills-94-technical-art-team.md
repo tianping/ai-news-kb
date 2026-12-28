@@ -114,6 +114,6 @@ Cursor / Kiro / Codex 见仓库 README 和官网。官方 Marketplace 审核未�
 
 ## 相关笔记
 
-- [Blender 四个 AI 插件：LoopCut、Scenario、video-to-blender、Blender Skills](2026-10-23-blender-ai-plugins-loopcut-video-to-blender-skills.md)（那篇的 blender-skills 是 EL4CTEO 的 22 技能版本，与本篇不是同一个项目）
+- [Blender 四个 AI 插件：LoopCut、Scenario、video-to-blender、Blender Skills](2026-10-23-blender-ai-plugins-loopcut-video-to-blender-skills.md)（那篇的 blender-skills 是 EL4CTEO 的 22 技能版本，与本篇不是同一个项目，最新情况见[单独笔记](2026-12-28-el4cteo-blender-agent-skills-beginner.md)）
 - [Codex + Blender 做 IP 角色建模像提线木偶，换付费 Tripo 才像](2026-10-23-codex-blender-vs-tripo-ip-character.md)：实测提醒，AI+Blender 做高还原角色仍弱
 - [Scenario for Blender](2026-10-23-scenario-for-blender-ai-plugin-mcp.md)
