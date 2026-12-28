@@ -4,6 +4,7 @@
 - **来源**：微信公众号「AI傻瓜学堂」，2026-12-01
 - **原标题**：小白也能玩转 Blender：先装这 28 个 Skill，再把建模、材质、打光和渲染串起来
 - **URL**：https://mp.weixin.qq.com/s/tnTqIJ3N_VfrpzBCurQdMA
+- **追加来源**：公众号「开源星探」，2026-11-14，《把建模到渲染的整套流程打包成 28 个 Agent Skill，一个月 Stars 破千！》，https://mp.weixin.qq.com/s/jvqJ8zkEsP1pfTiJjF11og （2026-12-28 并入）
 - **仓库**：https://github.com/EL4CTEO/blender-skills （MIT，7,997 Star，v2.1.3，2026-12-26）
 - **标签**：#Blender #AgentSkill #3D #新手入门
 - **相关**：[Blender 与 Three.js 选型及导航](2026-12-27-blender-threejs-three-routes-guide.md) · [官方 MCP 与社区版](2026-12-27-blender-lab-official-mcp-server.md) · [四个 AI 插件](2026-10-23-blender-ai-plugins-loopcut-video-to-blender-skills.md)
@@ -69,6 +70,14 @@ Make this street a rainy night with puddles and lightning.
 
 后两句要求场景里**已经有**角色或街道模型。
 
+「开源星探」一文还给了三句，同样需要先有模型或场景：
+
+```text
+Check this model for z-fighting and floating parts, then export it for Roblox.
+Give my character a shirt and hair cards, then retarget this Mixamo run onto it.
+Light this scene like golden hour and render it with Cycles.
+```
+
 ## 从建模到渲染会用到什么
 
 - **起点**：`blender-core`，分配任务，规定 5.x 的写法
@@ -78,6 +87,17 @@ Make this street a rainy night with puddles and lightning.
 - **出图**：渲染、合成、相机构图
 - **导出**：Unity、Unreal、Godot、Roblox、网页、USD
 - **收尾**：`blender-asset-qa`，查面重叠、浮空零件、法线和权重
+
+## 它主要防哪些坑
+
+直接让 AI 写 Blender 脚本，常见问题不只是报错，还有「能跑但做得不对」：
+
+- 贴图烘焙前没处理好 UV，贴上去发糊
+- 权重分配不当，角色一抬手皮肤就撕裂
+- 坐标轴没转换，导进引擎后模型躺倒。Blender 是 Z 轴朝上，**Unity 是 Y 轴朝上**
+- 毛发没做 LOD，镜头拉远还在渲染全部细节
+
+提要求时把这些写成验收条件，比只说「做好看点」有用。
 
 ## 两种运行方式
 
@@ -94,5 +114,6 @@ Make this street a rainy night with puddles and lightning.
 
 - ✅ 仓库、MIT 许可、28 个技能、支持的 Agent：属实
 - ❗技能清单和安装方式以最新版为准
+- ❗「开源星探」一文写「Unity 的 Z-up 坐标」，写反了，见上文
 - ⚠️ 中文提示词效果：原文说没有实测，我也没有
 - 我没有安装或运行
