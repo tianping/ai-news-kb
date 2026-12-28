@@ -4,6 +4,7 @@
 - **来源**：微信公众号「GitHub宝典」，2026-12-11
 - **原标题**：再见 ElevenLabs，一个神级声音克隆工具！
 - **URL**：https://mp.weixin.qq.com/s/6TzKe9cTpsAjXxM-Q9czrg
+- **追加来源**：公众号「Github开源项目优选」，2026-12-27，《135k star！…VoiceStudio 上手》，https://mp.weixin.qq.com/s/tSa2Zae6cFoxgNQEhz5t3g （2026-12-28 并入安装步骤）
 - **仓库**：https://github.com/debpalash/VoiceStudio （软件 AGPL-3.0，136,525 Star，稳定版 v0.6.3，2026-12-24）
 - **官网**：https://voicestudio.sh
 - **标签**：#声音克隆 #TTS #视频配音 #语音转文字 #本地部署
@@ -41,12 +42,66 @@
 
 ## 安装
 
-从[发布页](https://github.com/debpalash/VoiceStudio/releases/latest)下载安装包，优先选**稳定版**，不要选 beta。
+选**稳定版**，不要选 beta。命令已对照官方 README。
 
-- **Windows 10/11**：约需 10 GB 空闲磁盘
-- **Mac**：Apple 芯片、macOS 13.3 以上可本地运行；Intel Mac 只能连接另一台电脑
-- **Linux**：有安装包和 Docker
+**最简单：下载安装包**
+- Windows 10/11：[微软商店](https://apps.microsoft.com/detail/9PDMFM4FG106)，或[发布页](https://github.com/debpalash/VoiceStudio/releases/latest)的 `.exe`。约需 10 GB 空闲磁盘
+- Mac：发布页的 `.dmg`，拖进「应用程序」。需要 Apple 芯片和 macOS 13.3 以上；Intel Mac 只能连接另一台电脑
+- Ubuntu / Debian：发布页的 `.deb`；其他 Linux 用 AppImage
+
+**用命令安装**
+
+```bash
+# Mac（Homebrew）
+brew tap debpalash/tap
+brew trust --cask debpalash/tap/voicestudio
+brew install --cask debpalash/tap/voicestudio
+
+# Mac 或 Linux 一键脚本
+curl -fsSL https://voicestudio.sh/install | sh
+
+# 卸载，保留数据
+curl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall
+```
+
+```powershell
+# Windows PowerShell
+irm https://voicestudio.sh/install.ps1 | iex
+```
+
+一键脚本会直接运行网上下载的代码，不放心就用安装包。
+
+**Docker（无界面服务器，CPU）**
+
+```bash
+export OMNIVOICE_API_KEY="$(openssl rand -hex 32)"
+docker run -d --name omnivoice \
+  -p 127.0.0.1:3900:3900 \
+  -e OMNIVOICE_API_KEY \
+  -e OMNIVOICE_DATA_DIR=/app/omnivoice_data \
+  -v omnivoice-data:/app/omnivoice_data \
+  ghcr.io/debpalash/voicestudio:stable
+printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
+```
+
+然后打开 http://localhost:3900 ，填入上面显示的密钥。
+
+**让 Claude Code / Codex 代装**
+
+```text
+Install the VoiceStudio app on this device and verify it works, following https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md
+```
+
+**常见问题**
+- Mac 提示「已损坏，无法打开」：是系统安全拦截，不是文件坏了，按[官方说明](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md#gatekeeper-quarantine)处理
 - 没有显卡也能用，只是更慢
+- 手机版（Android 10+、iOS 17+）目前是预览版
+
+## 第一次使用
+
+1. 打开「声音克隆」，选一个现成声音，或添加一段干净的录音
+2. 输入文字，点生成
+3. 软件会先询问是否下载模型。**这时看清模型的许可和大小**，再同意
 
 ## 隐私和合规
 
@@ -64,7 +119,7 @@
 
 - ✅ 仓库真实，星数从原文的 12.5 万涨到约 13.7 万
 - ✅ 本地运行、无需账号、646 种语言、多引擎、MCP：与仓库说明一致
-- ❗原文漏掉默认模型的非商用限制
+- ❗GitHub宝典一文漏掉默认模型的非商用限制；「Github开源项目优选」一文写明了
 - ⚠️ 「神级」「替代 ElevenLabs」是宣传说法，没有看到同条件的音质对比
 - 我没有安装，也没有试听
 
