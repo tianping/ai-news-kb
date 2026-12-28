@@ -5,7 +5,7 @@
 - **原文**：https://mp.weixin.qq.com/s/1S6Dl1BKpVz31xSOIov0uw
 - **分类**：02 工具与产品 / ADE / 多 Agent 编排
 - **项目**：[stablyai/orca](https://github.com/stablyai/orca) · orca.dev
-- **相关**：[从零上手 Orca：Worktree 并行 + Bot 团队操作指南（胡瑞奇AI）](2026-12-16-orca-ade-worktree-multi-agent-bots-guide.md)（同一工具，那篇偏界面操作和 orca.yaml，这篇偏 Bots、编排和不足）· [Mira ADE](2026-12-11-mira-ade-multi-agent-multi-machine.md)
+- **相关**：[小团队怎么管一群 bot：组织方法](2026-12-28-orca-team-managing-bots-org-method.md) · [从零上手 Orca：Worktree 并行 + Bot 团队操作指南（胡瑞奇AI）](2026-12-16-orca-ade-worktree-multi-agent-bots-guide.md)（同一工具，那篇偏界面操作和 orca.yaml，这篇偏 Bots、编排和不足）· [Mira ADE](2026-12-11-mira-ade-multi-agent-multi-machine.md)
 
 > 一句话：Orca 自己不做模型，是**调度层**：把终端里能跑的 CLI Agent（Claude Code、Codex、Grok、Copilot、DeepSeek Harness 等 30 多个）收进一个界面，让**一个协调者带多个 worker 并行**，还能从 Slack、Linear、GitHub 派活，在手机上接管。
 
