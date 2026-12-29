@@ -39,6 +39,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [Claude Opus 5.6 纯代码在浏览器里造出 3D 交互数字人 Nobody：1.7 万行代码、3.3MB、无图无模型（新智元 + GitHub 官方 README 核对）](02-tools/2026-12-29-opus56-nobody-3d-human-browser.md) — ⚠️ 利益相关：整理助手就是 Claude。Eddiz（土耳其）让 Opus 5.6 在 Claude Code 写 17,393 行 TS+WebGPU+Web Audio，无外部库无图无 3D 扫描，3.3MB 单 HTML（2.5MB gz）；可捏脸、泼水（34,800 粒子）、年龄滑块 8↔90；已对官方 README 核 16.5 万顶点、51,855 四面体 GPU 每秒 480 次、23 块肌肉、197,162 根毛发；❗测量脚本未开源无法复现；MIT、891 star、需独显+Chrome (2026-12-29)
 - [小团队怎么管一群 AI bot：Orca 创始人的分工、三层审核和边界（dtsola + 核对）](02-tools/2026-12-28-orca-team-managing-bots-org-method.md) — 一个 bot 一个岗位、AI 互审加人做最后判断、任务真隔离；附审核提示词和科研用法；❗「4 人」与 YC 页面 25 名员工不符，仓库积压约 8,000 个问题；新 bot 默认完全访问，接触外部内容的应改为先询问 (2026-12-28)
 - [DirectorSkills：10 本影视教材拆成 98 个 AI 技能，框架可借鉴，但「书中案例」有编造（嘤嘤怪唔系我 + 仓库抽查）](02-tools/2026-12-28-directorskills-film-books-98-skills.md) — geegl/directorskills（MIT，110 星）：覆盖编剧、分镜、灯光、调色、声音；❗至少 8 个技能的「书中案例」引用了原书出版后才上映的电影；「路由测试 100%」之前的报告仅 56.9%；六段技能写法值得借鉴；附稳妥用法和提示词 (2026-12-28)
 - [Blender Agent Skills（EL4CTEO）：28 个技能带新手从建模走到渲染，原文版本已过时（AI傻瓜学堂 + 仓库核对）](02-tools/2026-12-28-el4cteo-blender-agent-skills-beginner.md) — EL4CTEO/blender-skills（MIT，约 8 千星，v2.1.3）：28 个技能加 45 个后台工具，可不装 MCP 直接后台运行；❗与 arjun988 的 95 技能版同名但不是一个项目；原文讲 1.3.4，三个技能已合并、新增三个；附安装命令、新手提示词；未实测 (2026-12-28)
