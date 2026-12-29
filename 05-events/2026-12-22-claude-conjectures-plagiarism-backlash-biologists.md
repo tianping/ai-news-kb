@@ -5,9 +5,47 @@
 - **一手来源**：MIT Technology Review《Why biologists sense an AI reckoning ahead》2026-12-21 https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead ；Jacob West-Roberts 的 X 帖 https://x.com/Jwestrob/status/2133940936669581496 ；Martin Steinegger 的 Bluesky / LinkedIn
 - 收录日期：2026-12-22
 - **前情**：[Claude Conjectures 270 条生物学猜想](../04-papers/2026-12-20-claude-conjectures-270-biology.md)（12-20 收录，本篇是其后续争议）
+- **后续（2026-12-29 补）**：[ART 噬菌体酶争议前传 + 条款后门逐条核对](#2026-12-29-更新art-噬菌体酶争议前传与条款后门逐条核对)
 - ⚠️ **利益相关（必须先说）**：整理这条笔记的助手就是 Claude，由 Anthropic 开发，而本文的内容是**指控 Anthropic 挪用生物学家未发表的研究**。下文一律以 MITTR 原文和当事人公开帖子为准，正反两方的说法都完整列出，不替任何一方修饰。
 
 ---
+
+## 2026-12-29 更新：ART 噬菌体酶争议前传与条款后门逐条核对
+
+- **追加来源**：公众号（2026-12-29），https://mp.weixin.qq.com/s/Zmg3P6fAqOlZ3MN9HGtvog
+- ⚠️ 利益相关同上：整理者是 Anthropic 的模型 Claude。以下只引条款原文与官方来源，不替当事方担保。
+
+### ART 噬菌体酶争议（本篇 12-22 节的「前科」，本篇首次补全细节）
+
+- **Mario Rodríguez Mestre（哥本哈根大学计算生物学博士生）**，研究巨型噬菌体里一类特殊逆转录酶（团队私下叫 jumbotrons），四年未发表。
+- **9-23 Anthropic 官宣**：950 个 Claude 智能体扫基因库 21 小时、烧 2.1 亿 token「自主发现」全新酶系统（ART）。Mestre 发现对方公布结果与自己四年研究高度重合。
+- Anthropic 回应「不拿用户对话训模型、生物团队无权看聊天记录」；Mestre 无法自证也无法查服务器日志，**连夜搬空所有项目离开 Claude**。
+- ✅ 原始记录：[Claude 自主发现 ART 酶系统](../01-models/2026-09-23-claude-discovers-art-enzyme-system.md)（12-22 节「前科」已提及，本轮补细节）
+
+### 个人版条款的两道后门（本篇 12-27 更新表里已有，本轮补来源核对）
+
+| 原文说法 | 核实 |
+|---|---|
+| 点过赞或踩 → 整段对话留存 5 年、退出训练开关也无效 | ✅ 多源一致：[jazz.security](https://jazz.security/dlp-explained/dlp-basics/is-claude-safe-for-company-data/)、[academyofai.com](https://www.academyofai.com/p/claude-terms-of-service-privacy-policy-2026)、[developersdigest.tech](https://www.developersdigest.tech/blog/anthropic-opt-out-privacy-policy-rl-environments-api-zdr-2026) |
+| 被安全系统打标 → 输入输出最长留 2 年、评分留 7 年 | ✅ 同上，jazz.security 与 getvoibe 一致 |
+| 2026-06 新规：Opus 5.6 等前沿模型强制留存 30 天 | ⚠️ 12-27 节已记「有例外：符合条件企业内部可继续零留存」，原文未提例外 |
+
+### Claude Conjectures 资助协议条款（12-22 节已记 8 条专利、3.4/3.5/3.6 节，本轮补细节）
+
+- **8 条猜想末尾有「已提交专利申请」**（其中 2 条在论文第 29 页承认是美国临时专利），剩 6 条不写申请人。美国临时专利不对外公开，权利要求最晚 **2028-06** 才落定。8 条里 **5 条仍对外开放申请资助**。
+- **赔付上限 1000 美元**（12-27 节记「100 美元或过去六个月付费中较高者」，本轮核对两处数字不同，⚠️ 待核官方条款原文）
+- 资助 = 12 万现金 + 10 万算力代金券（券一年不用作废）
+
+### NSF 提醒（✅ 已核）
+
+> 「Any information uploaded into generative AI tools not behind NSF's firewall is considered to be entering the public domain.」
+
+来源：[NSF Notice to Research Community](https://www.nsf.gov/news/notice-to-the-research-community-on-ai)。未公开的科研信息传上第三方生成式 AI，**法律上等同于进入公共领域**。
+
+### 实操建议（本篇 12-27 节「保护未发表研究」六条清单仍有效，本轮补充）
+
+- **TEE（可信执行环境）不是干净答案**：摸到物理服务器花不到 1000 美元就能得手，且跑不了闭源模型。真正干净的只有**断网的本地开源模型**。
+- 独家创新点、未定稿核心发现 → **不进公有闭源对话框**。工具可以借力，命根子握在自己手里。
 
 ## 2026-12-27 更新：条款、邮件事件和数学封锁（并入「图灵边界」一文）
 
