@@ -744,7 +744,8 @@
 | 06-academic | GitHub科研Skill热榜：10个项目按流程环节推荐 | 2026-08-12 |
 | 06-academic | GitHub 科研 AI 工具 Star 榜（2026-09-07 更新） | 2026-09-07 |
 | 03-industry | 美国拟封堵中国 AI 海外算力通道，东南亚数据中心或受审查 | 2026-09-08 |
-| 03-industry | Linux 终将统治桌面端、手写代码时代终结——DHH Lex Fridman 访谈精华 | 2026-09-08 |
+| 03-industry | Linux 终将统治桌面端、手写代码时代终结——DHH Lex Fridman 访谈精华 | 2026-09-08 || 03-industry | 一人指挥 23 个 AI 智能体干翻 10 人市场部：斯坦福 19% 就业缺口/Revelio 35% 招聘下滑已核（视角学社改写成稿 + BI 人物稿） | 2026-12-30 |
+
 | 01-models | Agnes 3.0 Flash 实测：免费模型又 +1 | 2026-09-08 |
 | 06-academic | Nature、Science 是否更偏爱中国环境负面研究？——近十年正刊论文统计 | 2026-08-26 |
 | 06-academic | Phil S. Baran：从差生到世界顶尖有机合成化学家 | 2026-08-29 |
