@@ -761,6 +761,8 @@
 | 02-tools | MiniMax H3 开源34天生态全景：从3.78GB量化到Redis作者纯C实现 | 2026-09-07 |
 | 02-tools | OpenMontage：一句话把 AI 编程助手变成视频工作室 | 2026-09-08 |
 | 02-tools | Uno Router 免费开放 GLM-5.2/5.3 系列：搜索+推理版全 $0 | 2026-09-07 || 02-tools | GPT-6.3 Astra 写实 3D 工作流：Blender MCP + UE5.9 Unreal MCP + Three.js + C++ | 2026-12-30 ||| 02-tools | 超高品质 Claude 3D 内容视频 Skill（@MrTacticalX：Fable 5.2 + 3×Opus 5.5，$118.66/6h38m） | 2026-12-30
+| 02-tools | Visualize Skill：一句话生成带语音讲解的 3D 交互剖面图（Aaryan1524，实时 3397 star，MIT） | 2026-12-30 |
+
 
 | 06-academic | 情感关系中让对方叫"爸爸"或"妈妈"的心理分析 | 2026-08-29 |
 
