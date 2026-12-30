@@ -465,6 +465,7 @@
 | 分类 | 笔记 | 日期 |
 |------|------|------|
 | 02-tools | SolidWorks Agent：面向 AI 代理的 SolidWorks 2024 自动建模引擎，离线索引+干涉归因+国标出图（songchengtie/solidworks-agent，12-25 建仓 3 star，仓库核对） | 2026-12-29 |
+| 02-tools | CINEMA DNA 导演型视频生成 Skill（不生成图，公众号实测九镜不漂移） | 2026-12-29 |
 | 02-tools | SolidWorks AI 自动建模三件套：建模/设计知识/交付验证三个 Skills 怎么选（仓库逐项核对） | 2026-12-29 |
 | 05-events | 谷歌承认 Gemini 4 两款模型代码被拷走，Alphabet 报 8-K 重大网络安全事件（新智元 + 官方核对） | 2026-12-29 |
 | 03-industry | Seedance 时代 AI 视频创作者 2026 年终自述：月入数万刀 → 封杀归零 → 回万刀正轨（第一人称 + 模型时间线核对） | 2026-12-29 |
