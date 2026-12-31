@@ -39,6 +39,7 @@
 - 开源模型动态
 
 ### 二、工具与产品
+- [img2threejs：一张参考图写成可动画 Three.js 代码，带分阶段质检门禁（我是小清禾 + GitHub 仓库核实）](02-tools/2026-12-30-img2threejs-image-to-threejs-code.md) — img2threejs/img2threejs（Apache-2.0，约 24,300 星）：给一张参考图驱动编程 Agent 走 8 阶段锁定流水线写成纯 TypeScript Three.js 程序化模型，不走摄影测量不抽网格；交付 ObjectSculptSpec JSON + 工厂函数（返回 THREE.Group，挂挂点/碰撞体/骨骼接口）；Python 3.10 标准库零依赖管规则和质检，模型只看并排对比图做视觉判断；fail-closed 路由（置信度 < 0.82 停下来问人）、手性检查、几何硬伤在渲染前拦截；单张图背面靠镜像推断标低置信度；插件体系 cs2/character/img2glb；在线演示 img2threejs.io；本库 3D 笔记可互看 (2026-12-30)
 - [Claude Opus 5.6 纯代码在浏览器里造出 3D 交互数字人 Nobody：1.7 万行代码、3.3MB、无图无模型（新智元 + GitHub 官方 README 核对）](02-tools/2026-12-29-opus56-nobody-3d-human-browser.md) — ⚠️ 利益相关：整理助手就是 Claude。Eddiz（土耳其）让 Opus 5.6 在 Claude Code 写 17,393 行 TS+WebGPU+Web Audio，无外部库无图无 3D 扫描，3.3MB 单 HTML（2.5MB gz）；可捏脸、泼水（34,800 粒子）、年龄滑块 8↔90；已对官方 README 核 16.5 万顶点、51,855 四面体 GPU 每秒 480 次、23 块肌肉、197,162 根毛发；❗测量脚本未开源无法复现；MIT、891 star、需独显+Chrome (2026-12-29)
 - [小团队怎么管一群 AI bot：Orca 创始人的分工、三层审核和边界（dtsola + 核对）](02-tools/2026-12-28-orca-team-managing-bots-org-method.md) — 一个 bot 一个岗位、AI 互审加人做最后判断、任务真隔离；附审核提示词和科研用法；❗「4 人」与 YC 页面 25 名员工不符，仓库积压约 8,000 个问题；新 bot 默认完全访问，接触外部内容的应改为先询问 (2026-12-28)
 - [DirectorSkills：10 本影视教材拆成 98 个 AI 技能，框架可借鉴，但「书中案例」有编造（嘤嘤怪唔系我 + 仓库抽查）](02-tools/2026-12-28-directorskills-film-books-98-skills.md) — geegl/directorskills（MIT，110 星）：覆盖编剧、分镜、灯光、调色、声音；❗至少 8 个技能的「书中案例」引用了原书出版后才上映的电影；「路由测试 100%」之前的报告仅 56.9%；六段技能写法值得借鉴；附稳妥用法和提示词 (2026-12-28)
